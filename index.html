@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1F3A">
+  <title>Jordan Can Refer You | Phoenix Community &amp; Family Resources</title>
+  <meta name="description" content="Find vetted Phoenix community and veteran resources, family help, and transparently disclosed money and gig referrals with Jordan Can Refer You.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jordan Can Refer You | Phoenix Community Resources">
+  <meta property="og:description" content="A trusted starting place for Phoenix family support, veteran resources, and clearly disclosed money and gig referrals.">
+  <meta property="og:url" content="https://beacons.ai/JordanCanReferU">
+  <!-- Add your Google Search Console verification meta tag here. -->
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f3eb;
+      --ink: #24352e;
+      --muted: #64736a;
+      --green: #355a47;
+      --green-dark: #294536;
+      --rust: #b86143;
+      --line: #dedfd3;
+      --card: #fffefa;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 86% 13%, rgba(216, 173, 111, .14), transparent 30rem),
+        var(--paper);
+      color: var(--ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    .page {
+      width: min(100% - 2rem, 1060px);
+      margin-inline: auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.25rem;
+      border-bottom: 1px solid rgba(36, 53, 46, .12);
+    }
+
+    .wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      color: var(--ink);
+      font-size: .96rem;
+      font-weight: 750;
+      letter-spacing: -.025em;
+      text-decoration: none;
+    }
+
+    .mark {
+      display: grid;
+      width: 2rem;
+      aspect-ratio: 1;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fffefa;
+      font-family: Georgia, serif;
+      font-size: 1rem;
+      font-weight: 400;
+    }
+
+    .location {
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 650;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+
+    main { padding-block: clamp(3.5rem, 9vw, 7rem) 4rem; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(250px, .75fr);
+      align-items: center;
+      gap: clamp(2.5rem, 8vw, 6.5rem);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      margin: 0 0 1.15rem;
+      color: var(--rust);
+      font-size: .76rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 1.35rem;
+      height: 1px;
+      background: currentColor;
+      content: "";
+    }
+
+    h1, h2, p { margin-top: 0; }
+
+    h1 {
+      max-width: 13ch;
+      margin-bottom: 1.2rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(3rem, 8vw, 5.7rem);
+      font-weight: 500;
+      letter-spacing: -.065em;
+      line-height: .99;
+    }
+
+    h1 span { color: var(--green); }
+
+    .intro {
+      max-width: 38rem;
+      margin-bottom: 1.8rem;
+      color: #526259;
+      font-size: clamp(1.02rem, 2.4vw, 1.18rem);
+      line-height: 1.75;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 3.2rem;
+      align-items: center;
+      justify-content: center;
+      gap: .6rem;
+      padding: .8rem 1.15rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: .92rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color .18s ease, border-color .18s ease, transform .18s ease;
+    }
+
+    .button:hover { transform: translateY(-2px); }
+    .button:focus-visible { outline: 3px solid #d59b72; outline-offset: 3px; }
+
+    .button-primary {
+      background: var(--green);
+      color: #fffefa;
+    }
+
+    .button-primary:hover { background: var(--green-dark); }
+
+    .button-secondary {
+      border-color: #cbd1c7;
+      background: rgba(255, 254, 250, .55);
+      color: var(--ink);
+    }
+
+    .button-secondary:hover { border-color: var(--green); }
+
+    .button svg { width: 1rem; height: 1rem; }
+
+    .hero-art {
+      position: relative;
+      display: grid;
+      min-height: 310px;
+      overflow: hidden;
+      place-items: center;
+      border: 1px solid rgba(53, 90, 71, .12);
+      border-radius: 48% 48% 1.5rem 1.5rem;
+      background: #e8e9dc;
+      isolation: isolate;
+    }
+
+    .hero-art::before,
+    .hero-art::after {
+      position: absolute;
+      z-index: -1;
+      border-radius: 50%;
+      content: "";
+    }
+
+    .hero-art::before {
+      width: 14rem;
+      aspect-ratio: 1;
+      top: 2rem;
+      right: -2rem;
+      background: #d7a977;
+      opacity: .8;
+    }
+
+    .hero-art::after {
+      width: 18rem;
+      aspect-ratio: 1;
+      bottom: -7rem;
+      left: -3rem;
+      background: #68806c;
+      opacity: .75;
+    }
+
+    .sun {
+      position: absolute;
+      top: 3.6rem;
+      left: 3rem;
+      width: .55rem;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #fff4d8;
+      box-shadow: 0 0 0 1rem rgba(255, 244, 216, .22), 0 0 0 2rem rgba(255, 244, 216, .12);
+    }
+
+    .art-note {
+      position: relative;
+      z-index: 1;
+      width: min(78%, 250px);
+      padding: 1.35rem;
+      border: 1px solid rgba(255, 255, 255, .64);
+      border-radius: 1rem;
+      background: rgba(255, 254, 250, .82);
+      box-shadow: 0 16px 40px rgba(36, 53, 46, .1);
+      backdrop-filter: blur(8px);
+    }
+
+    .art-note small {
+      display: block;
+      margin-bottom: .45rem;
+      color: var(--rust);
+      font-size: .68rem;
+      font-weight: 750;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .art-note strong {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      font-weight: 500;
+      letter-spacing: -.035em;
+      line-height: 1.2;
+    }
+
+    .art-note span {
+      display: block;
+      margin-top: .55rem;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .resource-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: clamp(3.5rem, 8vw, 6.5rem);
+      border-block: 1px solid var(--line);
+    }
+
+    .resource {
+      padding: 1.3rem 1rem 1.3rem 0;
+    }
+
+    .resource + .resource {
+      padding-left: 1.25rem;
+      border-left: 1px solid var(--line);
+    }
+
+    .resource strong {
+      display: block;
+      margin-bottom: .2rem;
+      font-size: .94rem;
+    }
+
+    .resource span {
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    .trust {
+      display: grid;
+      grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+      gap: 2rem;
+      align-items: start;
+      padding-block: clamp(3rem, 7vw, 5rem);
+    }
+
+    h2 {
+      margin-bottom: .7rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 500;
+      letter-spacing: -.045em;
+      line-height: 1.1;
+    }
+
+    .trust-copy {
+      max-width: 39rem;
+      margin-bottom: 0;
+      color: #526259;
+      line-height: 1.8;
+    }
+
+    .trust-copy strong { color: var(--ink); }
+
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.5rem;
+      border-top: 1px solid rgba(36, 53, 46, .12);
+      color: var(--muted);
+      font-size: .84rem;
+    }
+
+    .email {
+      color: var(--green-dark);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 700px) {
+      .hero { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-art { min-height: 260px; border-radius: 8rem 8rem 1.25rem 1.25rem; }
+      .resource-strip { grid-template-columns: 1fr; }
+      .resource, .resource + .resource { padding: 1rem 0; border-left: 0; }
+      .resource + .resource { border-top: 1px solid var(--line); }
+      .trust { grid-template-columns: 1fr; gap: .6rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f8fa;
+      --ink: #0B1F3A;
+      --muted: #52657b;
+      --green: #0B1F3A;
+      --green-dark: #07162b;
+      --rust: #9a7410;
+      --line: #d7dee8;
+      --card: #fff;
+      --gold: #C9A227;
+    }
+
+    body {
+      background: #f7f8fa;
+      color: var(--ink);
+    }
+    .page { width: min(100% - 2rem, 1120px); }
+    .topbar { border-color: var(--line); }
+    .mark { background: var(--gold); color: var(--ink); }
+    .eyebrow { color: #80610a; }
+    h1 span { color: var(--ink); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: .09em; text-underline-offset: .12em; }
+    .intro, .trust-copy { color: var(--muted); }
+    .button-primary { background: var(--ink); }
+    .button-primary:hover { background: var(--green-dark); }
+    .button-secondary { border-color: #c6cfdb; background: #fff; }
+    .button-secondary:hover { border-color: var(--gold); }
+    .hero-art {
+      min-height: 330px;
+      border: 1px solid #d5dce7;
+      border-radius: 2rem;
+      background: #e9eef4;
+    }
+    .hero-art::before { background: #d9c06d; opacity: .42; }
+    .hero-art::after { background: #274361; opacity: .32; }
+    .art-note { border-color: #fff; background: rgba(255,255,255,.92); }
+    .parrot-stamp { position: absolute; top: 46%; left: 36%; width: min(58%, 230px); transform: translate(-50%, -50%); }
+    .hero-art .art-note { position: absolute; right: 1rem; bottom: 1rem; z-index: 2; width: min(62%, 230px); padding: 1rem; }
+    .art-note small { color: #80610a; }
+    .resource-strip { display: none; }
+    .hub { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
+    .hub-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.25rem; }
+    .hub-heading h2 { margin: 0; }
+    .hub-heading p { max-width: 33rem; margin: 0; color: var(--muted); font-size: .92rem; }
+    .hub-tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: center; margin-bottom: .85rem; }
+    .search-wrap { position: relative; }
+    .search-wrap svg { position: absolute; top: 50%; left: 1rem; width: 1.1rem; height: 1.1rem; transform: translateY(-50%); color: var(--muted); }
+    .search-input { width: 100%; min-height: 3.2rem; padding: .8rem 1rem .8rem 2.9rem; border: 1px solid var(--line); border-radius: .8rem; background: white; color: var(--ink); font: inherit; }
+    .search-input:focus { outline: 3px solid rgba(201,162,39,.32); border-color: var(--gold); }
+    .live-link { color: var(--ink); font-size: .88rem; font-weight: 750; text-decoration-color: var(--gold); text-underline-offset: 4px; white-space: nowrap; }
+    .tabs {
+      display: flex; gap: .5rem; overflow-x: auto; padding: .2rem .1rem .7rem;
+      scrollbar-width: thin; scrollbar-color: #bac6d5 transparent; scroll-snap-type: x mandatory;
+    }
+    .tab {
+      flex: 0 0 auto; min-height: 2.75rem; padding: .65rem 1rem; border: 1px solid var(--line);
+      border-radius: 999px; background: white; color: var(--ink); font: inherit; font-size: .87rem;
+      font-weight: 700; cursor: pointer; scroll-snap-align: start;
+    }
+    .tab[aria-selected="true"] { border-color: var(--ink); background: var(--ink); color: white; }
+    .tab:focus-visible, .faq-toggle:focus-visible, .back-top:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .resource-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding-top: .5rem; }
+    .resource-card { display: flex; flex-direction: column; min-height: 205px; padding: 1.25rem; border: 1px solid var(--line); border-radius: 1rem; background: white; box-shadow: 0 8px 26px rgba(11,31,58,.045); }
+    .resource-card[hidden] { display: none; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .75rem; }
+    .card-category { color: #596e85; font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .expiry { padding: .25rem .55rem; border-radius: 999px; background: #fff3cc; color: #624a08; font-size: .7rem; font-weight: 750; white-space: nowrap; }
+    .resource-card h3 { margin: 0 0 .45rem; font-size: 1.08rem; letter-spacing: -.02em; }
+    .resource-card p { margin: 0 0 1.1rem; color: var(--muted); font-size: .87rem; line-height: 1.6; }
+    .card-link { display: inline-flex; align-items: center; gap: .4rem; margin-top: auto; color: var(--ink); font-size: .88rem; font-weight: 800; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+    .empty-state { grid-column: 1 / -1; margin: 0; padding: 2rem; border: 1px dashed #b6c2d0; border-radius: 1rem; color: var(--muted); text-align: center; }
+    .trust { border-top: 1px solid var(--line); margin-top: 3rem; }
+    .trust h2 { color: var(--ink); }
+    .email { color: var(--ink); }
+    footer { border-color: var(--line); }
+    .footer-social { display: flex; gap: 1rem; }
+    .footer-social a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
+    .faq-toggle, .back-top {
+      position: fixed; z-index: 20; display: grid; place-items: center; width: 3.35rem; height: 3.35rem;
+      border: 0; border-radius: 50%; background: var(--ink); color: white; box-shadow: 0 8px 24px rgba(11,31,58,.24); cursor: pointer;
+    }
+    .faq-toggle { right: 1.1rem; bottom: 1.1rem; font-size: .8rem; font-weight: 850; }
+    .faq-panel {
+      position: fixed; z-index: 19; right: 1.1rem; bottom: 5.2rem; display: none; width: min(22rem, calc(100vw - 2rem));
+      max-height: min(70vh, 34rem); overflow-y: auto; padding: 1.2rem; border: 1px solid var(--line); border-radius: 1rem; background: white;
+      box-shadow: 0 18px 50px rgba(11,31,58,.2);
+    }
+    .faq-panel[data-open="true"] { display: block; }
+    .faq-panel h2 { margin-bottom: 1rem; font-family: inherit; font-size: 1.15rem; font-weight: 800; letter-spacing: -.02em; }
+    .faq-panel details { padding: .8rem 0; border-top: 1px solid var(--line); }
+    .faq-panel summary { color: var(--ink); font-size: .9rem; font-weight: 750; cursor: pointer; }
+    .faq-panel p { margin: .55rem 0 0; color: var(--muted); font-size: .84rem; }
+    .back-top { display: none; right: 1.35rem; bottom: 5.2rem; width: 2.65rem; height: 2.65rem; border: 1px solid white; background: var(--gold); color: var(--ink); text-decoration: none; font-size: 1.2rem; }
+    .back-top[data-visible="true"] { display: grid; }
+    .faq-form { display: flex; gap: .45rem; margin-top: .9rem; }
+    .faq-input { width: 100%; min-width: 0; padding: .65rem .75rem; border: 1px solid var(--line); border-radius: .65rem; font: inherit; font-size: .84rem; }
+    .faq-submit { padding: .6rem .8rem; border: 0; border-radius: .65rem; background: var(--gold); color: var(--ink); font: inherit; font-size: .82rem; font-weight: 800; cursor: pointer; }
+    .faq-answer { min-height: 2.5rem; margin: .7rem 0 0; color: var(--muted); font-size: .84rem; }
+    .faq-note { margin: .4rem 0 0; color: var(--muted); font-size: .72rem; }
+    .resource-grid { touch-action: pan-y; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 2rem; }
+      .hero-art { min-height: 260px; }
+      .hub-heading { display: block; }
+      .hub-heading p { margin-top: .55rem; }
+      .hub-tools { grid-template-columns: 1fr; gap: .6rem; }
+      .live-link { justify-self: start; }
+      .resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .trust { grid-template-columns: 1fr; gap: .6rem; }
+    }
+    @media (max-width: 520px) {
+      .location { font-size: .68rem; }
+      .resource-grid { grid-template-columns: 1fr; }
+      .resource-card { min-height: 175px; }
+      footer { align-items: flex-start; flex-direction: column; }
+      .back-top { right: 1.45rem; bottom: 5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Jordan Can Refer You home">
+        <span class="mark" aria-hidden="true">J</span>
+        <span>Jordan Can Refer You</span>
+      </a>
+      <span class="location">Phoenix, Arizona</span>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">A helpful place to start</p>
+          <h1 id="page-title">Good people.<br><span>Helpful paths.</span></h1>
+          <p class="intro">A community resource hub for Phoenix families—bringing together vetted local and veteran resources, family support, and transparent money and gig referrals, all in one place.</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">
+              Visit the resource hub
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="button button-secondary" href="https://facebook.com/JordanCanReferU" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a class="button button-secondary" href="https://instagram.com/jordancanreferu" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Jordan Can Refer You parrot stamp">
+          <div class="art-note">
+            <small>Phoenix • Arizona</small>
+            <strong>Neighbors helping neighbors.</strong>
+            <span>Useful links, shared with care.</span>
+          </div>
+          <svg class="parrot-stamp" viewBox="0 0 220 220" role="img" aria-label="Parrot emblem">
+            <circle cx="110" cy="110" r="96" fill="none" stroke="#0B1F3A" stroke-width="4"/>
+            <circle cx="110" cy="110" r="85" fill="none" stroke="#C9A227" stroke-width="2" stroke-dasharray="3 6"/>
+            <path d="M75 143c-10-25-3-55 18-73 19-16 46-17 63-3-13 3-22 11-27 21 18 2 31 16 32 34-1 29-24 47-56 46-12 0-23-6-30-14z" fill="#0B1F3A"/>
+            <path d="M117 66c19-13 42-7 51 9-11 0-19 4-24 12-10-4-20-11-27-21z" fill="#C9A227"/>
+            <path d="M157 92l25 9-23 13c4-8 3-15-2-22z" fill="#C9A227" stroke="#0B1F3A" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="139" cy="91" r="4" fill="#fff"/>
+            <path d="M82 144c18 5 35 1 48-10-5 15-17 27-34 31M96 115c-5 17-3 32 8 44" fill="none" stroke="#C9A227" stroke-width="5" stroke-linecap="round"/>
+            <path d="M95 167l-5 11m18-12-2 12" stroke="#0B1F3A" stroke-width="4" stroke-linecap="round"/>
+            <text x="110" y="34" text-anchor="middle" fill="#0B1F3A" font-size="9" font-family="system-ui, sans-serif" font-weight="800" letter-spacing="2">JORDAN CAN REFER YOU</text>
+            <text x="110" y="202" text-anchor="middle" fill="#0B1F3A" font-size="9" font-family="system-ui, sans-serif" font-weight="800" letter-spacing="2">PHOENIX • AZ</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="hub" id="resources" aria-labelledby="hub-title">
+        <div class="hub-heading">
+          <h2 id="hub-title">Browse the hub</h2>
+          <p>Choose a topic or search for what you need. Visit the live hub for current program details and availability.</p>
+        </div>
+        <div class="hub-tools">
+          <label class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input class="search-input" id="resource-search" type="search" placeholder="Search resources and topics" aria-label="Search resources and topics">
+          </label>
+          <a class="live-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Open the live hub ↗</a>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Resource categories" id="category-tabs">
+          <button class="tab" type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="resource-results" data-category="all">All resources</button>
+          <button class="tab" type="button" role="tab" id="tab-phoenix" aria-selected="false" aria-controls="resource-results" data-category="phoenix" tabindex="-1">Phoenix community</button>
+          <button class="tab" type="button" role="tab" id="tab-veterans" aria-selected="false" aria-controls="resource-results" data-category="veterans" tabindex="-1">Veterans</button>
+          <button class="tab" type="button" role="tab" id="tab-family" aria-selected="false" aria-controls="resource-results" data-category="family" tabindex="-1">Family help</button>
+          <button class="tab" type="button" role="tab" id="tab-money" aria-selected="false" aria-controls="resource-results" data-category="money" tabindex="-1">Money</button>
+          <button class="tab" type="button" role="tab" id="tab-gigs" aria-selected="false" aria-controls="resource-results" data-category="gigs" tabindex="-1">Gigs</button>
+          <button class="tab" type="button" role="tab" id="tab-connect" aria-selected="false" aria-controls="resource-results" data-category="connect" tabindex="-1">Connect</button>
+        </div>
+        <div class="resource-grid" id="resource-results" role="tabpanel" aria-labelledby="tab-all">
+          <article class="resource-card" data-category="phoenix" data-search="phoenix local community neighborhood help arizona">
+            <div class="card-top"><span class="card-category">Phoenix community</span></div>
+            <h3>Local connections</h3>
+            <p>Explore community resources and helpful local connections around Phoenix.</p>
+            <a class="card-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Browse the hub ↗</a>
+          </article>
+          <article class="resource-card" data-category="veterans" data-search="veterans veteran military service support resources">
+            <div class="card-top"><span class="card-category">Veterans</span></div>
+            <h3>Veteran resources</h3>
+            <p>Find shared resources and support options for veterans and their families.</p>
+            <a class="card-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Browse the hub ↗</a>
+          </article>
+          <article class="resource-card" data-category="family" data-search="family household children support help">
+            <div class="card-top"><span class="card-category">Family help</span></div>
+            <h3>Support for families</h3>
+            <p>Browse practical starting points for Phoenix-area families and households.</p>
+            <a class="card-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Browse the hub ↗</a>
+          </article>
+          <article class="resource-card" data-category="money" data-search="money income savings financial referral">
+            <div class="card-top"><span class="card-category">Money</span><span class="expiry" data-expiration="">Check expiration</span></div>
+            <h3>Money-related referrals</h3>
+            <p>Review money and savings opportunities, including referral links when available.</p>
+            <a class="card-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Review details ↗</a>
+          </article>
+          <article class="resource-card" data-category="gigs" data-search="gig work flexible jobs earning opportunity">
+            <div class="card-top"><span class="card-category">Gigs</span><span class="expiry" data-expiration="">Check expiration</span></div>
+            <h3>Gig opportunities</h3>
+            <p>Explore flexible work referrals and check current eligibility and terms.</p>
+            <a class="card-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Review details ↗</a>
+          </article>
+          <article class="resource-card" data-category="connect" data-search="connect social contact facebook instagram jordan">
+            <div class="card-top"><span class="card-category">Connect</span></div>
+            <h3>Stay connected</h3>
+            <p>Follow along for updates and send a note if you have a question or resource to share.</p>
+            <a class="card-link" href="mailto:jordancanreferyou@gmail.com">Email Jordan ↗</a>
+          </article>
+          <p class="empty-state" id="empty-state" hidden>No matches yet. Try another search or choose a different topic.</p>
+        </div>
+      </section>
+
+      <section class="trust" aria-labelledby="trust-title">
+        <h2 id="trust-title">How This Works</h2>
+        <p class="trust-copy">I only share programs and resources I’ve taken time to check. Every situation is different, so please review the details and decide what works for you. <strong>If a link is a referral and I may benefit, I’ll say so clearly</strong>—you’re always free to use a direct link instead.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>Questions or a resource to share?</span>
+      <a class="email" href="mailto:jordancanreferyou@gmail.com">jordancanreferyou@gmail.com</a>
+      <nav class="footer-social" aria-label="Social profiles">
+        <a href="https://facebook.com/JordanCanReferU" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://instagram.com/jordancanreferu" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </nav>
+    </footer>
+  </div>
+  <section class="faq-panel" id="faq-panel" aria-labelledby="faq-title" aria-hidden="true">
+    <h2 id="faq-title">Resource FAQ</h2>
+    <details>
+      <summary>How do you choose what to share?</summary>
+      <p>I share programs and resources I have taken time to check. Please confirm current eligibility and details with each provider.</p>
+    </details>
+    <details>
+      <summary>Will I know if a link is a referral?</summary>
+      <p>Yes. Referral links are disclosed clearly, and you can always look for a direct option instead.</p>
+    </details>
+    <details>
+      <summary>Do offers and deadlines change?</summary>
+      <p>They can. Check the provider's page for current terms, availability, and expiration dates before applying.</p>
+    </details>
+    <form class="faq-form" id="faq-form">
+      <label class="sr-only" for="faq-question">Ask a resource question</label>
+      <input class="faq-input" id="faq-question" type="search" placeholder="Ask about referrals or dates">
+      <button class="faq-submit" type="submit">Ask</button>
+    </form>
+    <p class="faq-answer" id="faq-answer" aria-live="polite">I can help with resource checks, referral disclosure, and finding the hub.</p>
+    <p class="faq-note">Quick answers based on this page; no external AI service is connected.</p>
+  </section>
+  <button class="faq-toggle" id="faq-toggle" type="button" aria-expanded="false" aria-controls="faq-panel" aria-label="Open resource FAQ">FAQ</button>
+  <a class="back-top" id="back-top" href="#home" aria-label="Back to top">↑</a>
+  <style>
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    @media (max-width: 520px) {
+      .hero-art .art-note { width: min(68%, 220px); padding: .8rem; }
+      .parrot-stamp { left: 34%; width: min(62%, 210px); }
+    }
+  </style>
+  <script>
+    (() => {
+      const tabList = document.querySelector("#category-tabs");
+      const tabs = [...tabList.querySelectorAll('[role="tab"]')];
+      const cards = [...document.querySelectorAll(".resource-card")];
+      const search = document.querySelector("#resource-search");
+      const results = document.querySelector("#resource-results");
+      const emptyState = document.querySelector("#empty-state");
+      const backTop = document.querySelector("#back-top");
+      let activeCategory = "all";
+
+      const filterCards = () => {
+        const query = search.value.trim().toLocaleLowerCase();
+        let visibleCount = 0;
+        cards.forEach((card) => {
+          const matchesCategory = activeCategory === "all" || card.dataset.category === activeCategory;
+          const searchable = `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase();
+          const visible = matchesCategory && searchable.includes(query);
+          card.hidden = !visible;
+          if (visible) visibleCount += 1;
+        });
+        emptyState.hidden = visibleCount > 0;
+      };
+
+      const selectTab = (tab) => {
+        activeCategory = tab.dataset.category;
+        tabs.forEach((item) => {
+          const selected = item === tab;
+          item.setAttribute("aria-selected", String(selected));
+          item.tabIndex = selected ? 0 : -1;
+        });
+        results.setAttribute("aria-labelledby", tab.id);
+        tab.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
+        filterCards();
+      };
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => selectTab(tab));
+        tab.addEventListener("keydown", (event) => {
+          const direction = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
+          if (!direction) return;
+          event.preventDefault();
+          const next = tabs[(index + direction + tabs.length) % tabs.length];
+          selectTab(next);
+          next.focus();
+        });
+      });
+      search.addEventListener("input", filterCards);
+
+      document.querySelectorAll("[data-expiration]").forEach((badge) => {
+        const expiration = badge.dataset.expiration;
+        if (!expiration) {
+          badge.textContent = "Check expiration";
+          return;
+        }
+        const date = new Date(`${expiration}T23:59:59`);
+        if (Number.isNaN(date.getTime())) {
+          badge.textContent = "Check expiration";
+          return;
+        }
+        badge.textContent = date < new Date() ? "Expired — verify" : `Expires ${date.toLocaleDateString()}`;
+        badge.setAttribute("aria-label", `Offer ${badge.textContent}`);
+      });
+
+      let touchStartX = 0;
+      let touchStartY = 0;
+      results.addEventListener("touchstart", (event) => {
+        touchStartX = event.changedTouches[0].clientX;
+        touchStartY = event.changedTouches[0].clientY;
+      }, { passive: true });
+      results.addEventListener("touchend", (event) => {
+        const deltaX = event.changedTouches[0].clientX - touchStartX;
+        const deltaY = event.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(deltaX) < 70 || Math.abs(deltaX) < Math.abs(deltaY) * 1.3) return;
+        const currentIndex = tabs.findIndex((tab) => tab.dataset.category === activeCategory);
+        const nextIndex = Math.max(0, Math.min(tabs.length - 1, currentIndex + (deltaX < 0 ? 1 : -1)));
+        selectTab(tabs[nextIndex]);
+      }, { passive: true });
+
+      const faqToggle = document.querySelector("#faq-toggle");
+      const faqPanel = document.querySelector("#faq-panel");
+      faqToggle.addEventListener("click", () => {
+        const open = faqToggle.getAttribute("aria-expanded") !== "true";
+        faqToggle.setAttribute("aria-expanded", String(open));
+        faqToggle.setAttribute("aria-label", open ? "Close resource FAQ" : "Open resource FAQ");
+        faqPanel.dataset.open = String(open);
+        faqPanel.setAttribute("aria-hidden", String(!open));
+        if (open) document.querySelector("#faq-question").focus();
+      });
+      document.querySelector("#faq-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const question = document.querySelector("#faq-question").value.toLocaleLowerCase();
+        const answer = document.querySelector("#faq-answer");
+        if (/expir|date|deadline|current|available/.test(question)) {
+          answer.textContent = "Offer dates and availability can change. Check the provider's current terms before applying.";
+        } else if (/refer|disclos|commission|earn/.test(question)) {
+          answer.textContent = "Referral links are disclosed clearly. You can choose a direct option instead.";
+        } else if (/veteran|family|phoenix|local|resource|find|hub/.test(question)) {
+          answer.textContent = "Choose a topic above or open the live hub for the latest Phoenix-area resources.";
+        } else if (question.trim()) {
+          answer.textContent = "I don't have a verified answer for that yet. Email jordancanreferyou@gmail.com and I'll do my best to help.";
+        } else {
+          answer.textContent = "Try asking about resource dates, referral links, or finding Phoenix-area help.";
+        }
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && faqToggle.getAttribute("aria-expanded") === "true") faqToggle.click();
+      });
+      const updateBackTop = () => {
+        backTop.dataset.visible = String(window.scrollY > 420);
+      };
+      window.addEventListener("scroll", updateBackTop, { passive: true });
+      updateBackTop();
+    })();
+  </script>
+</body>
+</html>
