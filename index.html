@@ -491,12 +491,13 @@
         <div>
           <p class="eyebrow">A helpful place to start</p>
           <h1 id="page-title">Good people.<br><span>Helpful paths.</span></h1>
-          <p class="intro">A community resource hub for Phoenix families—bringing together vetted local and veteran resources, family support, and transparent money and gig referrals, all in one place.</p>
+          <p class="intro">A veteran-owned community resource hub for Phoenix families—bringing together local and veteran resources, family support, and clearly labeled money and employment referrals.</p>
           <div class="actions">
-            <a class="button button-primary" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">
-              Visit the resource hub
+            <a class="button button-primary" href="resources.html">
+              Explore the full resource directory
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
+            <a class="button button-secondary" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Beacons offers &amp; referrals ↗</a>
             <a class="button button-secondary" href="https://facebook.com/JordanCanReferU" target="_blank" rel="noopener noreferrer">Facebook</a>
             <a class="button button-secondary" href="https://instagram.com/jordancanreferu" target="_blank" rel="noopener noreferrer">Instagram</a>
           </div>
@@ -526,22 +527,22 @@
       <section class="hub" id="resources" aria-labelledby="hub-title">
         <div class="hub-heading">
           <h2 id="hub-title">Browse the hub</h2>
-          <p>Choose a topic or search for what you need. Visit the live hub for current program details and availability.</p>
+          <p>Choose a topic or search for what you need. Use the full directory for provider details and verification notes.</p>
         </div>
         <div class="hub-tools">
           <label class="search-wrap">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
             <input class="search-input" id="resource-search" type="search" placeholder="Search resources and topics" aria-label="Search resources and topics">
           </label>
-          <a class="live-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Open the live hub ↗</a>
+          <a class="live-link" href="resources.html">Open the full resource directory ↗</a>
         </div>
         <div class="tabs" role="tablist" aria-label="Resource categories" id="category-tabs">
           <button class="tab" type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="resource-results" data-category="all">All resources</button>
           <button class="tab" type="button" role="tab" id="tab-phoenix" aria-selected="false" aria-controls="resource-results" data-category="phoenix" tabindex="-1">Phoenix community</button>
           <button class="tab" type="button" role="tab" id="tab-veterans" aria-selected="false" aria-controls="resource-results" data-category="veterans" tabindex="-1">Veterans</button>
           <button class="tab" type="button" role="tab" id="tab-family" aria-selected="false" aria-controls="resource-results" data-category="family" tabindex="-1">Family help</button>
-          <button class="tab" type="button" role="tab" id="tab-money" aria-selected="false" aria-controls="resource-results" data-category="money" tabindex="-1">Money</button>
-          <button class="tab" type="button" role="tab" id="tab-gigs" aria-selected="false" aria-controls="resource-results" data-category="gigs" tabindex="-1">Gigs</button>
+          <button class="tab" type="button" role="tab" id="tab-money" aria-selected="false" aria-controls="resource-results" data-category="money" tabindex="-1">Money and referrals</button>
+          <button class="tab" type="button" role="tab" id="tab-gigs" aria-selected="false" aria-controls="resource-results" data-category="gigs" tabindex="-1">Gigs and employment</button>
           <button class="tab" type="button" role="tab" id="tab-connect" aria-selected="false" aria-controls="resource-results" data-category="connect" tabindex="-1">Connect</button>
         </div>
         <div class="resource-grid" id="resource-results" role="tabpanel" aria-labelledby="tab-all">
@@ -587,7 +588,7 @@
 
       <section class="trust" aria-labelledby="trust-title">
         <h2 id="trust-title">How This Works</h2>
-        <p class="trust-copy">I only share programs and resources I’ve taken time to check. Every situation is different, so please review the details and decide what works for you. <strong>If a link is a referral and I may benefit, I’ll say so clearly</strong>—you’re always free to use a direct link instead.</p>
+        <p class="trust-copy">This directory is a starting point, not confirmation that a program is currently available. Each listing shows its verification status; please confirm eligibility, terms, and availability with the official provider. <strong>Any tracked link and potential compensation must be disclosed clearly</strong>—you can always visit a provider directly instead.</p>
       </section>
     </main>
 
@@ -604,11 +605,11 @@
     <h2 id="faq-title">Resource FAQ</h2>
     <details>
       <summary>How do you choose what to share?</summary>
-      <p>I share programs and resources I have taken time to check. Please confirm current eligibility and details with each provider.</p>
+      <p>Listings are starting points, and their verification status is shown on the directory. Please confirm current eligibility and details with each provider.</p>
     </details>
     <details>
       <summary>Will I know if a link is a referral?</summary>
-      <p>Yes. Referral links are disclosed clearly, and you can always look for a direct option instead.</p>
+      <p>Tracked links and compensation must be disclosed clearly. You can always visit a provider directly instead.</p>
     </details>
     <details>
       <summary>Do offers and deadlines change?</summary>
@@ -727,9 +728,9 @@
         if (/expir|date|deadline|current|available/.test(question)) {
           answer.textContent = "Offer dates and availability can change. Check the provider's current terms before applying.";
         } else if (/refer|disclos|commission|earn/.test(question)) {
-          answer.textContent = "Referral links are disclosed clearly. You can choose a direct option instead.";
+          answer.textContent = "Tracked links and potential compensation must be clearly disclosed. You can visit a provider directly instead.";
         } else if (/veteran|family|phoenix|local|resource|find|hub/.test(question)) {
-          answer.textContent = "Choose a topic above or open the live hub for the latest Phoenix-area resources.";
+          answer.textContent = "Choose a topic above or open the full resource directory and check each listing's verification status.";
         } else if (question.trim()) {
           answer.textContent = "I don't have a verified answer for that yet. Email jordancanreferyou@gmail.com and I'll do my best to help.";
         } else {

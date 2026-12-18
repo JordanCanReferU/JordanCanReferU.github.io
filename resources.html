@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" href="data:,">
+  <title>Phoenix &amp; Veteran Resource Directory | Jordan Can Refer You</title>
+  <meta name="description" content="Browse Phoenix community, veteran, family, employment, and financial resources from Jordan Can Refer You. Public services are separated from referral listings.">
+  <link rel="canonical" href="https://jordancanreferu.github.io/resources.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Phoenix &amp; Veteran Resource Directory | Jordan Can Refer You">
+  <meta property="og:description" content="A searchable guide to Phoenix community, veteran, family, and employment resources, with referral offers clearly separated.">
+  <meta property="og:url" content="https://jordancanreferu.github.io/resources.html">
+  <meta property="og:site_name" content="Jordan Can Refer You">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Phoenix &amp; Veteran Resource Directory">
+  <meta name="twitter:description" content="Search Phoenix-area community, veteran, family, and employment resources.">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #0B1F3A;
+      --gold: #C9A227;
+      --paper: #f7f8fa;
+      --ink: #17283d;
+      --muted: #52657b;
+      --line: #d7dee8;
+      --white: #fff;
+      --focus: #8a6800;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.6 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--navy); }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .skip-link { position: absolute; z-index: 5; top: .5rem; left: .5rem; padding: .7rem 1rem; transform: translateY(-160%); background: var(--white); color: var(--navy); }
+    .skip-link:focus { transform: none; }
+    .page { width: min(100% - 2rem, 1120px); margin-inline: auto; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+    .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--navy); font-weight: 800; text-decoration: none; }
+    .mark { display: grid; width: 2rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--gold); color: var(--navy); font-family: Georgia, serif; }
+    .location { color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    main { padding-block: 2.5rem 4rem; }
+    .intro { max-width: 48rem; }
+    .eyebrow { margin-bottom: .5rem; color: #705600; font-size: .75rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2, h3 { color: var(--navy); line-height: 1.2; }
+    h1 { margin: 0 0 .75rem; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.2rem, 6vw, 3.6rem); letter-spacing: -.04em; }
+    h2 { margin: 0 0 .5rem; font-size: 1.5rem; }
+    .intro-copy { color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-block: 1rem 1.4rem; }
+    .button { display: inline-flex; min-height: 2.9rem; align-items: center; justify-content: center; padding: .65rem 1rem; border: 1px solid var(--navy); border-radius: .6rem; background: var(--navy); color: var(--white); font-weight: 750; text-decoration: none; }
+    .button-secondary { border-color: #bac6d5; background: var(--white); color: var(--navy); }
+    .notice { margin-block: 1.5rem; padding: 1rem 1.1rem; border-left: 4px solid var(--gold); border-radius: .35rem; background: #fff8df; color: #493b10; }
+    .notice p { margin: 0; }
+    .notice p + p { margin-top: .45rem; }
+    .controls { margin-block: 1.5rem 1rem; }
+    .search-label { display: block; margin-bottom: .4rem; color: var(--navy); font-weight: 750; }
+    .search { width: 100%; min-height: 3.1rem; padding: .7rem .9rem; border: 1px solid #aebaca; border-radius: .65rem; background: var(--white); color: var(--ink); font: inherit; }
+    .tabs { display: flex; flex-wrap: wrap; gap: .5rem; padding-block: .9rem; }
+    .tab { min-height: 2.65rem; padding: .55rem .85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--navy); font: inherit; font-size: .87rem; font-weight: 750; cursor: pointer; }
+    .tab[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--white); }
+    .result-count { min-height: 1.5rem; margin: .2rem 0 .7rem; color: var(--muted); font-size: .9rem; }
+    .resource-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .resource-card { min-width: 0; padding: 1.15rem; border: 1px solid var(--line); border-radius: .9rem; background: var(--white); box-shadow: 0 6px 20px rgb(11 31 58 / 5%); }
+    .resource-card[hidden] { display: none; }
+    .resource-card h3 { margin: .25rem 0 .6rem; font-size: 1.12rem; }
+    .category { display: inline-block; color: #52657b; font-size: .72rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
+    .kind { display: inline-block; margin: .45rem 0; padding: .18rem .5rem; border-radius: 999px; background: #e9f1eb; color: #214b35; font-size: .74rem; font-weight: 800; }
+    .kind-referral { background: #fff1c4; color: #614900; }
+    .resource-card p { margin: .35rem 0; color: var(--muted); font-size: .9rem; }
+    .resource-card p strong { color: var(--ink); }
+    .source-link { display: inline-block; margin-top: .55rem; font-weight: 800; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    .metadata { margin-top: .75rem !important; padding-top: .7rem; border-top: 1px solid #e8ebf0; font-size: .82rem !important; }
+    .empty { grid-column: 1 / -1; padding: 1.5rem; border: 1px dashed #9aa9bb; border-radius: .8rem; color: var(--muted); text-align: center; }
+    .footnote { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .8rem; padding-block: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    footer a { font-weight: 700; }
+    @media (max-width: 650px) {
+      .resource-grid { grid-template-columns: 1fr; }
+      .topbar { align-items: flex-start; }
+      .location { max-width: 8rem; text-align: right; }
+      .tab { flex: 1 1 auto; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to resources</a>
+  <div class="page">
+    <header class="topbar">
+      <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">J</span><span>Jordan Can Refer You</span></a>
+      <span class="location">Veteran-owned · Phoenix, Arizona</span>
+    </header>
+    <main id="main-content">
+      <div class="intro">
+        <p class="eyebrow">Phoenix, Arizona · Community-first</p>
+        <h1>Community &amp; Veteran Resource Directory</h1>
+        <p class="intro-copy">A starting point for local support, veteran services, family needs, work and training, and optional financial referrals. Use the official provider link to confirm current availability, eligibility, and terms.</p>
+        <div class="actions">
+          <a class="button" href="#resource-list">Browse all resources</a>
+          <a class="button button-secondary" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Visit Beacons for current offers ↗</a>
+        </div>
+      </div>
+
+      <aside class="notice" aria-label="Verification and referral information">
+        <p><strong>Draft verification notice:</strong> Resource links and live program details could not be checked during this draft. Every listing is marked <strong>Verification Required</strong>; confirm the provider, eligibility, availability, and last-verified date before sharing as current.</p>
+        <p><strong>Public services vs. referrals:</strong> Listings marked “Free public resource” are included as community starting points and are not referral offers. Financial brand names below are a requested review list only: their current Beacons presence, offer terms, tracked links, and compensation are not confirmed.</p>
+      </aside>
+
+      <section class="controls" aria-label="Find resources">
+        <label class="search-label" for="resource-search">Search resources</label>
+        <input class="search" id="resource-search" type="search" placeholder="Try housing, food, VA benefits, jobs…" autocomplete="off">
+        <nav class="tabs" id="category-tabs" aria-label="Resource categories">
+          <button class="tab" type="button" data-category="all" aria-pressed="true">All Resources</button>
+          <button class="tab" type="button" data-category="phoenix" aria-pressed="false">Phoenix Community</button>
+          <button class="tab" type="button" data-category="veterans" aria-pressed="false">Veterans</button>
+          <button class="tab" type="button" data-category="family" aria-pressed="false">Family Help</button>
+          <button class="tab" type="button" data-category="money" aria-pressed="false">Money and Referrals</button>
+          <button class="tab" type="button" data-category="gigs" aria-pressed="false">Gigs and Employment</button>
+          <button class="tab" type="button" data-category="connect" aria-pressed="false">Connect</button>
+        </nav>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+      </section>
+
+      <section id="resource-list" aria-label="Resource listings">
+        <div class="resource-grid" id="resource-results">
+          <article class="resource-card" data-category="phoenix family" data-search="211 arizona community help housing food utility health care transportation referrals">
+            <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>211 Arizona</h3>
+            <p>Statewide community-information and referral service; ask about local housing, food, utility, health, and other support options.</p>
+            <p><strong>Eligibility:</strong> Contact the service for current access, language, and program requirements; availability depends on the listed program.</p>
+            <a class="source-link" href="https://211arizona.org/" target="_blank" rel="noopener noreferrer">Official site: 211 Arizona ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public information service.<br><strong>Expiration:</strong> Not applicable to a public directory; program dates vary.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix family" data-search="phoenix human services emergency assistance housing family community">
+            <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>City of Phoenix Human Services</h3>
+            <p>City information about human services, community programs, and assistance for Phoenix residents.</p>
+            <p><strong>Eligibility:</strong> Program-specific; confirm Phoenix residency, income, documents, and current intake requirements with the City.</p>
+            <a class="source-link" href="https://www.phoenix.gov/humanservices" target="_blank" rel="noopener noreferrer">Official site: Phoenix Human Services ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; program availability varies.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix family" data-search="phoenix housing assistance rent affordable housing">
+            <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>Phoenix Housing Department</h3>
+            <p>City housing information and program entry points. Check the City's current notices for open applications and waitlists.</p>
+            <p><strong>Eligibility:</strong> Depends on the housing program; income, household, and application rules must be confirmed with the City.</p>
+            <a class="source-link" href="https://www.phoenix.gov/housing" target="_blank" rel="noopener noreferrer">Official site: Phoenix Housing ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; openings and waitlists change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix family" data-search="maricopa county housing community services assistance">
+            <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>Maricopa County Human Services</h3>
+            <p>County information for human services and community assistance programs serving eligible residents.</p>
+            <p><strong>Eligibility:</strong> Program-specific; confirm location, income, household, and application requirements with the County.</p>
+            <a class="source-link" href="https://www.maricopa.gov/1421/Human-Services" target="_blank" rel="noopener noreferrer">Official site: Maricopa County ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; program schedules vary.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix family" data-search="APS Arizona Public Service electric utility bill assistance">
+            <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>APS customer assistance</h3>
+            <p>APS account and assistance-program information for customers seeking help with energy bills.</p>
+            <p><strong>Eligibility:</strong> Program and account requirements apply; confirm current availability directly with APS.</p>
+            <a class="source-link" href="https://www.aps.com/en/Residential/Account/Assistance-Programs" target="_blank" rel="noopener noreferrer">Official site: APS Assistance Programs ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix family" data-search="Salt River Project SRP electric utility bill assistance">
+            <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>SRP customer assistance</h3>
+            <p>SRP account information and possible bill-assistance pathways for eligible customers.</p>
+            <p><strong>Eligibility:</strong> Depends on the assistance option and account; confirm current terms with SRP.</p>
+            <a class="source-link" href="https://www.srpnet.com/account/assistance" target="_blank" rel="noopener noreferrer">Official site: SRP Assistance ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix family" data-search="Valley Metro bus light rail reduced fare transportation">
+            <span class="category">Phoenix Community</span><br><span class="kind">Free public resource</span>
+            <h3>Valley Metro fares and reduced-fare programs</h3>
+            <p>Public transit fare information for buses and light rail, including information about reduced-fare programs.</p>
+            <p><strong>Eligibility:</strong> Reduced fares require qualifying status and any required proof; check Valley Metro's current rules.</p>
+            <a class="source-link" href="https://www.valleymetro.org/fares/reduced-fare-programs" target="_blank" rel="noopener noreferrer">Official site: Valley Metro ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public transit information.<br><strong>Expiration:</strong> Not applicable; fares and eligibility may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix gigs" data-search="AZ at Work Arizona employment workforce training job search">
+            <span class="category">Phoenix Community · Gigs and Employment</span><br><span class="kind">Free public resource</span>
+            <h3>Arizona@Work</h3>
+            <p>State workforce-services entry point for job search, career services, and training information.</p>
+            <p><strong>Eligibility:</strong> Services and funding may have location, age, or program requirements; contact a local center to confirm.</p>
+            <a class="source-link" href="https://arizonaatwork.com/" target="_blank" rel="noopener noreferrer">Official site: Arizona@Work ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public workforce service.<br><strong>Expiration:</strong> Not applicable; program availability varies.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix gigs" data-search="Maricopa Community Colleges education career certificates training">
+            <span class="category">Phoenix Community · Gigs and Employment</span><br><span class="kind">Free public resource</span>
+            <h3>Maricopa Community Colleges</h3>
+            <p>Explore college programs, certificates, and career training offered across the Maricopa County community-college district.</p>
+            <p><strong>Eligibility:</strong> Admission, residency, tuition, and program requirements vary; confirm details with the college.</p>
+            <a class="source-link" href="https://www.maricopa.edu/degrees-certificates" target="_blank" rel="noopener noreferrer">Official site: Degrees and Certificates ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public education information.<br><strong>Expiration:</strong> Not applicable; catalog and enrollment dates change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="phoenix gigs" data-search="Arizona Job Connection employment jobs career">
+            <span class="category">Phoenix Community · Gigs and Employment</span><br><span class="kind">Free public resource</span>
+            <h3>Arizona Job Connection</h3>
+            <p>State job-search and workforce platform for exploring employment and career-service options.</p>
+            <p><strong>Eligibility:</strong> Job-seeker services vary; check platform and program requirements before applying.</p>
+            <a class="source-link" href="https://www.azjobconnection.gov/" target="_blank" rel="noopener noreferrer">Official site: Arizona Job Connection ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public workforce resource.<br><strong>Expiration:</strong> Not applicable; job postings change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+
+          <article class="resource-card" data-category="veterans" data-search="VA benefits veterans disability compensation pension claims">
+            <span class="category">Veterans</span><br><span class="kind">Free public resource</span>
+            <h3>VA benefits and services</h3>
+            <p>Official U.S. Department of Veterans Affairs information and entry point for benefits, services, and claims.</p>
+            <p><strong>Eligibility:</strong> Each benefit has its own service, discharge, and other requirements; confirm with VA or an accredited representative.</p>
+            <a class="source-link" href="https://www.va.gov/" target="_blank" rel="noopener noreferrer">Official site: VA.gov ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; benefit rules and application guidance can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="veterans" data-search="VA health care enrollment veterans healthcare">
+            <span class="category">Veterans</span><br><span class="kind">Free public resource</span>
+            <h3>VA health care</h3>
+            <p>Official VA information about health-care eligibility, enrollment, and care options.</p>
+            <p><strong>Eligibility:</strong> Enrollment depends on VA rules and individual circumstances; check current requirements with VA.</p>
+            <a class="source-link" href="https://www.va.gov/health-care/" target="_blank" rel="noopener noreferrer">Official site: VA Health Care ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; eligibility guidance can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="veterans" data-search="GI Bill education benefits veteran school training">
+            <span class="category">Veterans</span><br><span class="kind">Free public resource</span>
+            <h3>VA education benefits</h3>
+            <p>Official information about GI Bill programs and other VA education benefits for eligible service members, veterans, and family members.</p>
+            <p><strong>Eligibility:</strong> Depends on service history, benefit program, and other factors; verify with VA before making enrollment decisions.</p>
+            <a class="source-link" href="https://www.va.gov/education/" target="_blank" rel="noopener noreferrer">Official site: VA Education Benefits ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; rules and deadlines vary by benefit.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="veterans family" data-search="VA veteran homelessness housing homeless services">
+            <span class="category">Veterans · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>VA homeless programs</h3>
+            <p>VA information about housing support and services for veterans who are homeless or at risk of homelessness.</p>
+            <p><strong>Eligibility:</strong> Individual programs have different criteria; contact VA or the National Call Center for Homeless Veterans at 877-424-3838.</p>
+            <a class="source-link" href="https://www.va.gov/homeless/" target="_blank" rel="noopener noreferrer">Official site: VA Homeless Programs ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; program access can vary.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="veterans gigs" data-search="Veterans employment training jobs Department of Labor">
+            <span class="category">Veterans · Gigs and Employment</span><br><span class="kind">Free public resource</span>
+            <h3>U.S. Department of Labor Veterans' Employment and Training Service</h3>
+            <p>Federal information about veteran employment, training, transition, and workforce programs.</p>
+            <p><strong>Eligibility:</strong> Specific services vary by program and status; confirm requirements with the program or local workforce center.</p>
+            <a class="source-link" href="https://www.dol.gov/agencies/vets" target="_blank" rel="noopener noreferrer">Official site: DOL VETS ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public federal service.<br><strong>Expiration:</strong> Not applicable; program dates and services change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="veterans" data-search="Arizona Department Veterans Services benefits claims support">
+            <span class="category">Veterans</span><br><span class="kind">Free public resource</span>
+            <h3>Arizona Department of Veterans' Services</h3>
+            <p>State agency information about Arizona veteran services, benefits assistance, and community support.</p>
+            <p><strong>Eligibility:</strong> Services differ; confirm Arizona residency, veteran status, and program requirements with the agency.</p>
+            <a class="source-link" href="https://dvs.az.gov/" target="_blank" rel="noopener noreferrer">Official site: Arizona DVS ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public state service.<br><strong>Expiration:</strong> Not applicable; services and appointment availability change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="veterans family" data-search="Arizona Be Connected veterans families support">
+            <span class="category">Veterans · Family Help</span><br><span class="kind">Free public resource</span>
+            <h3>Be Connected Arizona</h3>
+            <p>Arizona's veteran and military family support network; use its official site to find current support and connection options.</p>
+            <p><strong>Eligibility:</strong> Confirm service-area and program eligibility directly with Be Connected.</p>
+            <a class="source-link" href="https://connectveterans.org/" target="_blank" rel="noopener noreferrer">Official site: Be Connected ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; community support resource.<br><strong>Expiration:</strong> Not applicable; services may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+
+          <article class="resource-card" data-category="family phoenix" data-search="Arizona DES SNAP food assistance nutrition">
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
+            <h3>Arizona DES Nutrition Assistance (SNAP)</h3>
+            <p>State information about Nutrition Assistance applications and program administration.</p>
+            <p><strong>Eligibility:</strong> Income, household, and other program rules apply; use DES to check current rules and apply.</p>
+            <a class="source-link" href="https://des.az.gov/services/basic-needs/food-assistance" target="_blank" rel="noopener noreferrer">Official site: Arizona DES Food Assistance ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public benefit information.<br><strong>Expiration:</strong> Not applicable; benefit amounts and rules may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="family phoenix" data-search="St Mary's Food Bank Phoenix food pantry food assistance">
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
+            <h3>St. Mary's Food Bank</h3>
+            <p>Food-bank information for finding food assistance and distribution locations in Arizona.</p>
+            <p><strong>Eligibility:</strong> Distribution schedules, service areas, and requirements vary; check with the food bank before traveling.</p>
+            <a class="source-link" href="https://www.stmarysfoodbank.org/" target="_blank" rel="noopener noreferrer">Official site: St. Mary's Food Bank ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="family phoenix" data-search="United Food Bank Arizona food pantry distribution">
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
+            <h3>United Food Bank</h3>
+            <p>Arizona food-bank information and food-assistance resources for individuals and families.</p>
+            <p><strong>Eligibility:</strong> Services and partner distributions vary by location; confirm current details with the organization.</p>
+            <a class="source-link" href="https://unitedfoodbank.org/" target="_blank" rel="noopener noreferrer">Official site: United Food Bank ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="family phoenix" data-search="Arizona WIC women infants children nutrition">
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
+            <h3>Arizona WIC</h3>
+            <p>State information about the Women, Infants, and Children nutrition program and local enrollment contacts.</p>
+            <p><strong>Eligibility:</strong> WIC has categorical, residency, and income criteria; verify current eligibility with Arizona WIC.</p>
+            <a class="source-link" href="https://www.azdhs.gov/prevention/azwic/" target="_blank" rel="noopener noreferrer">Official site: Arizona WIC ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public health program.<br><strong>Expiration:</strong> Not applicable; enrollment rules may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+          <article class="resource-card" data-category="family phoenix" data-search="Arizona DES family assistance cash benefits">
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
+            <h3>Arizona DES Family Assistance</h3>
+            <p>State information on family assistance and related basic-needs programs.</p>
+            <p><strong>Eligibility:</strong> Program-specific household and income rules apply; confirm requirements and application steps with DES.</p>
+            <a class="source-link" href="https://des.az.gov/services/basic-needs" target="_blank" rel="noopener noreferrer">Official site: Arizona DES Basic Needs ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public benefit information.<br><strong>Expiration:</strong> Not applicable; program rules and availability may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+          </article>
+
+          <article class="resource-card" data-category="money" data-search="SoFi finance banking referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>SoFi</h3><p>Requested provider to review against Beacons. No offer amount, reward, tracked URL, or terms are published here.</p>
+            <p><strong>Eligibility:</strong> Verification Required — check the specific product and offer terms with the provider.</p>
+            <a class="source-link" href="https://www.sofi.com/" target="_blank" rel="noopener noreferrer">Official site: SoFi ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Desert Financial Credit Union bank referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Desert Financial</h3><p>Requested provider to review against Beacons. No account offer, incentive, or terms are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — review account-specific membership and offer criteria with the credit union.</p>
+            <a class="source-link" href="https://www.desertfinancial.com/" target="_blank" rel="noopener noreferrer">Official site: Desert Financial ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Robinhood investing brokerage referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Robinhood</h3><p>Requested provider to review against Beacons. No brokerage promotion, reward, or conditions are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — check account, location, age, and offer rules with the provider.</p>
+            <a class="source-link" href="https://robinhood.com/" target="_blank" rel="noopener noreferrer">Official site: Robinhood ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Acorns investing savings referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Acorns</h3><p>Requested provider to review against Beacons. No account offer, reward, or conditions are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — check product fees, account terms, and offer eligibility with the provider.</p>
+            <a class="source-link" href="https://www.acorns.com/" target="_blank" rel="noopener noreferrer">Official site: Acorns ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Stash investing bank referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Stash</h3><p>Requested provider to review against Beacons. No account offer, reward, or terms are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — confirm product, account, age, and offer rules with the provider.</p>
+            <a class="source-link" href="https://www.stash.com/" target="_blank" rel="noopener noreferrer">Official site: Stash ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Bilt rent rewards referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Bilt</h3><p>Requested provider to review against Beacons. No card, membership, reward, or offer details are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — confirm current product and account terms with the provider.</p>
+            <a class="source-link" href="https://www.bilt.com/" target="_blank" rel="noopener noreferrer">Official site: Bilt ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Fetch rewards shopping referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Fetch</h3><p>Requested provider to review against Beacons. No reward value, offer, or redemption conditions are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — review current app, account, and reward terms with the provider.</p>
+            <a class="source-link" href="https://www.fetch.com/" target="_blank" rel="noopener noreferrer">Official site: Fetch ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Upside gas savings referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Upside</h3><p>Requested provider to review against Beacons. No offer, cash-back rate, or conditions are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — confirm participating locations, account rules, and current offer terms.</p>
+            <a class="source-link" href="https://www.upside.com/" target="_blank" rel="noopener noreferrer">Official site: Upside ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Ibotta shopping cash back referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Ibotta</h3><p>Requested provider to review against Beacons. No reward amount, redemption rules, or conditions are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — check current account and offer terms with the provider.</p>
+            <a class="source-link" href="https://www.ibotta.com/" target="_blank" rel="noopener noreferrer">Official site: Ibotta ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Honey PayPal browser shopping rewards referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Honey</h3><p>Requested provider to review against Beacons. No promotion, savings, or reward claims are made.</p>
+            <p><strong>Eligibility:</strong> Verification Required — confirm current product, account, and offer rules with the provider.</p>
+            <a class="source-link" href="https://www.joinhoney.com/" target="_blank" rel="noopener noreferrer">Official site: Honey ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Rakuten shopping cashback referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Rakuten</h3><p>Requested provider to review against Beacons. No offer amount, rate, or conditions are confirmed.</p>
+            <p><strong>Eligibility:</strong> Verification Required — check current membership, eligible purchases, and offer rules.</p>
+            <a class="source-link" href="https://www.rakuten.com/" target="_blank" rel="noopener noreferrer">Official site: Rakuten ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="money" data-search="Klarna payments shopping referral offer verification required">
+            <span class="category">Money and Referrals · Requested provider shortlist</span><br><span class="kind kind-referral">Referral details unverified</span>
+            <h3>Klarna</h3><p>Requested provider to review against Beacons. No credit, payment, promotion, or reward claims are made.</p>
+            <p><strong>Eligibility:</strong> Verification Required — review current product, approval, fees, and offer terms with the provider.</p>
+            <a class="source-link" href="https://www.klarna.com/" target="_blank" rel="noopener noreferrer">Official site: Klarna ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Whether a tracked link or compensation applies is Verification Required; no referral link included.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons and provider terms not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+
+          <article class="resource-card" data-category="connect" data-search="Beacons referral offers Jordan Can Refer You">
+            <span class="category">Connect</span><br><span class="kind">Referral destination — verify individual offers</span>
+            <h3>Jordan Can Refer You on Beacons</h3>
+            <p>Quick-access page for referral links and offers. Review each provider's live terms; this site does not promise any bonus or reward.</p>
+            <p><strong>Eligibility:</strong> Depends on each offer; verify on the provider's page before signing up.</p>
+            <a class="source-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Open Jordan's Beacons page ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Individual link tracking and compensation must be disclosed for each offer; verification pending.<br><strong>Offer expiration:</strong> Check each provider; Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons page not accessible during draft assembly (2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="connect" data-search="Facebook Jordan Can Refer You community contact">
+            <span class="category">Connect</span><br><span class="kind">Community channel</span>
+            <h3>Facebook</h3>
+            <p>Follow Jordan Can Refer You for community updates. Confirm posts for current program information before relying on them.</p>
+            <p><strong>Eligibility:</strong> Social account access is subject to Facebook's terms.</p>
+            <a class="source-link" href="https://facebook.com/JordanCanReferU" target="_blank" rel="noopener noreferrer">Jordan Can Refer You on Facebook ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer; post-specific links must be disclosed.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Verification Required — profile not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="connect" data-search="Instagram Jordan Can Refer You community contact">
+            <span class="category">Connect</span><br><span class="kind">Community channel</span>
+            <h3>Instagram</h3>
+            <p>Follow Jordan Can Refer You for community updates. Confirm posts for current program information before relying on them.</p>
+            <p><strong>Eligibility:</strong> Social account access is subject to Instagram's terms.</p>
+            <a class="source-link" href="https://instagram.com/jordancanreferu" target="_blank" rel="noopener noreferrer">Jordan Can Refer You on Instagram ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer; post-specific links must be disclosed.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Verification Required — profile not live-checked (draft assembled 2026-12-18).</p>
+          </article>
+          <article class="resource-card" data-category="connect" data-search="email contact Jordan Can Refer You community">
+            <span class="category">Connect</span><br><span class="kind">Community contact</span>
+            <h3>Contact Jordan</h3>
+            <p>Share a correction, ask about a resource, or suggest a community listing for review.</p>
+            <p><strong>Eligibility:</strong> Open contact channel; do not email sensitive personal or financial information.</p>
+            <a class="source-link" href="mailto:jordancanreferyou@gmail.com">Email Jordan ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Verification Required — contact address not independently confirmed (draft assembled 2026-12-18).</p>
+          </article>
+          <p class="empty" id="empty-state" hidden>No resources match. Try another search or choose a different category.</p>
+        </div>
+      </section>
+
+      <p class="footnote"><strong>Important:</strong> Jordan Can Refer You is a community referral hub, not a government agency, financial adviser, lender, or benefits administrator. Confirm applications, costs, eligibility, and deadlines with the official provider. Never send sensitive information through a social message.</p>
+    </main>
+    <footer>
+      <span>Jordan Can Refer You · Veteran-owned · Phoenix, Arizona</span>
+      <nav aria-label="Footer links">
+        <a href="index.html">Home</a>
+        <a href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Beacons ↗</a>
+        <a href="mailto:jordancanreferyou@gmail.com">Contact</a>
+      </nav>
+    </footer>
+  </div>
+  <script>
+    (() => {
+      const buttons = [...document.querySelectorAll(".tab")];
+      const cards = [...document.querySelectorAll(".resource-card")];
+      const search = document.querySelector("#resource-search");
+      const count = document.querySelector("#result-count");
+      const empty = document.querySelector("#empty-state");
+      let category = "all";
+
+      function filterResources() {
+        const query = search.value.trim().toLocaleLowerCase();
+        let visible = 0;
+        cards.forEach((card) => {
+          const categoryMatch = category === "all" || card.dataset.category.split(" ").includes(category);
+          const textMatch = `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase().includes(query);
+          card.hidden = !(categoryMatch && textMatch);
+          if (!card.hidden) visible += 1;
+        });
+        empty.hidden = visible !== 0;
+        count.textContent = `${visible} ${visible === 1 ? "resource" : "resources"} shown`;
+      }
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          category = button.dataset.category;
+          buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+          filterResources();
+        });
+        button.addEventListener("keydown", (event) => {
+          const direction = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
+          if (!direction) return;
+          event.preventDefault();
+          buttons[(buttons.indexOf(button) + direction + buttons.length) % buttons.length].focus();
+        });
+      });
+      search.addEventListener("input", filterResources);
+      filterResources();
+    })();
+  </script>
+</body>
+</html>
