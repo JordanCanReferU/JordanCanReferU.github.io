@@ -73,16 +73,11 @@
     }
 
     .mark {
-      display: grid;
-      width: 2rem;
-      aspect-ratio: 1;
-      place-items: center;
-      border-radius: 50%;
-      background: var(--green);
-      color: #fffefa;
-      font-family: Georgia, serif;
-      font-size: 1rem;
-      font-weight: 400;
+      display: block;
+      width: 2.8rem;
+      height: 2.8rem;
+      flex: 0 0 auto;
+      object-fit: contain;
     }
 
     .location {
@@ -376,7 +371,7 @@
     }
     .page { width: min(100% - 2rem, 1120px); }
     .topbar { border-color: var(--line); }
-    .mark { background: var(--gold); color: var(--ink); }
+    .mark { background: transparent; }
     .eyebrow { color: #80610a; }
     h1 span { color: var(--ink); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: .09em; text-underline-offset: .12em; }
     .intro, .trust-copy { color: var(--muted); }
@@ -480,7 +475,7 @@
   <div class="page">
     <header class="topbar">
       <a class="wordmark" href="#home" aria-label="Jordan Can Refer You home">
-        <span class="mark" aria-hidden="true">J</span>
+        <img class="mark" src="https://cdn.beacons.ai/user_content/beam/chat-images/generated/9uUrCfVfWqgnIDBpMOrcEGDBMQN2/supplied-de6115c40a9353b79f7c210b869aa37a.png" alt="Jordan Can Refer You — Phoenix Community Resources parrot stamp" width="56" height="56" referrerpolicy="no-referrer">
         <span>Jordan Can Refer You</span>
       </a>
       <span class="location">Phoenix, Arizona</span>
