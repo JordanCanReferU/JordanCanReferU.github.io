@@ -5,7 +5,12 @@ This draft is on `resource-hub-draft`; it is not approved for publication. The p
 ## What Muse needs to verify
 
 - [ ] Compare the supplied Dec 18, 2026 link list against the current Beacons page at <https://beacons.ai/jordancanreferu>. The draft now includes the provided URLs for SoFi Money, SoFi Invest, Desert Financial, Robinhood, Acorns, Stash, Bilt, Fetch, Upside, Ibotta, Honey, Rakuten, and Klarna. Confirm each exact URL is still live and listed publicly; hidden or archived links were not supplied.
-- [ ] For each listed provider, confirm whether Jordan receives compensation, provider/product description, eligibility, offer requirements, reward value, and expiration date against current official terms. The supplied SoFi wording (“up to $400” and “up to $1,500 in free stock”) is displayed only as a user-supplied claim and is not independently verified. Confirm it or remove it. Add no terms until directly verified. Use “Verification Required” wherever unconfirmed.
+- [ ] For each listed provider, confirm whether Jordan receives compensation, provider/product description, eligibility, offer requirements, reward value, and expiration date against current official terms. Add no offer details until directly verified. Use “Verification Required” wherever unconfirmed.
+- [ ] The unverified SoFi reward amounts have been removed from the directory. Only restore an amount after verifying it against the current official terms and recording the verification date.
+- [ ] Review the directory's affirmative referral disclosure: “These are referral links. Jordan may receive compensation or another benefit when you use one.” Confirm this accurately describes every link and revise if Jordan's compensation arrangement differs.
+- [ ] Confirm the updated SRP assistance and Valley Metro fares URLs open the right current information. Their domains could not be resolved during this draft; the revised destinations have not been independently confirmed.
+- [ ] Verify the Veterans Crisis Line contact details: call 988 then press 1, text 838255, and the eligibility/access statement. The official page could not be reached from this environment.
+- [ ] Compare Beacons for any veteran- or family-specific live items not in the supplied Dec 18 list. Those additional listing names and URLs were not available in the supplied data; add only after receiving and checking their current public links and terms.
 - [ ] Independently open every public-service source link in `resources.html`; verify it is the official provider page, the page still exists, and the description, service area, eligibility wording, contact details, and application path are accurate.
 - [ ] Confirm Arizona and Phoenix contact pathways for 211, City of Phoenix and Maricopa County services, housing, utility support, food assistance, transportation, education, and workforce programs. Check for emergency instructions and avoid implying guaranteed availability.
 - [ ] Verify VA benefits, health-care enrollment, GI Bill, homeless-veteran services and phone number, federal veteran employment services, Arizona Department of Veterans' Services, and Be Connected information.
@@ -22,6 +27,7 @@ This draft is on `resource-hub-draft`; it is not approved for publication. The p
 ## Current known limitations
 
 - Live websites could not be reached from the authoring environment (`ERR_NAME_NOT_RESOLVED`), including Beacons, the supplied Beacons CDN image URLs, and official source sites. No link, referral offer, reward amount, expiration, or eligibility claim has been live-verified.
-- Referral URLs and SoFi headline amounts were supplied by Jordan's Dec 18, 2026 list. They are present on the draft only, marked unverified, and must be checked before approval/publication.
+- Referral URLs were supplied by Jordan's Dec 18, 2026 list and are present on the draft only. The SoFi reward amounts were removed pending official verification.
+- Visible draft-verification notices remain because live verification has not occurred; remove or replace them only after Muse completes the checklist.
 - Resource links and program descriptions are draft starting points. Verify each link and detail before publication.
 - This checklist is for human verification; no Muse review or Jordan approval has happened yet.

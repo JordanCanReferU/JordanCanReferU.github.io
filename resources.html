@@ -44,7 +44,8 @@
     .page { width: min(100% - 2rem, 1120px); margin-inline: auto; }
     .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
     .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--navy); font-weight: 800; text-decoration: none; }
-    .mark { display: grid; width: 2rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--gold); color: var(--navy); font-family: Georgia, serif; }
+    .mark { display: block; width: 2.5rem; height: 2.5rem; flex: 0 0 auto; }
+    .mark svg { display: block; width: 100%; height: 100%; }
     .location { color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     main { padding-block: 2.5rem 4rem; }
     .intro { max-width: 48rem; }
@@ -66,6 +67,7 @@
     .tab { min-height: 2.65rem; padding: .55rem .85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--navy); font: inherit; font-size: .87rem; font-weight: 750; cursor: pointer; }
     .tab[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--white); }
     .result-count { min-height: 1.5rem; margin: .2rem 0 .7rem; color: var(--muted); font-size: .9rem; }
+    .resource-grid > .notice { grid-column: 1 / -1; margin-block: .3rem; }
     .resource-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
     .resource-card { min-width: 0; padding: 1.15rem; border: 1px solid var(--line); border-radius: .9rem; background: var(--white); box-shadow: 0 6px 20px rgb(11 31 58 / 5%); }
     .resource-card[hidden] { display: none; }
@@ -95,7 +97,17 @@
   <a class="skip-link" href="#main-content">Skip to resources</a>
   <div class="page">
     <header class="topbar">
-      <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">J</span><span>Jordan Can Refer You</span></a>
+      <a class="wordmark" href="index.html"><span class="mark">
+        <svg viewBox="0 0 100 100" role="img" aria-labelledby="parrot-title">
+          <title id="parrot-title">Jordan Can Refer You parrot emblem</title>
+          <circle cx="50" cy="50" r="47" fill="#0B1F3A"/>
+          <path d="M29 66c-5-13-1-29 10-38 10-9 24-9 33-2-7 2-12 6-14 11 10 1 17 9 17 18-1 16-13 25-30 25-7 0-13-3-16-8z" fill="#fff"/>
+          <path d="M51 31c10-7 22-4 27 5-6 0-10 2-13 7-5-2-10-6-14-12z" fill="#C9A227"/>
+          <path d="m73 45 14 5-13 7c2-4 1-8-1-12z" fill="#C9A227" stroke="#0B1F3A" stroke-width="2"/>
+          <circle cx="63" cy="44" r="2" fill="#0B1F3A"/>
+          <path d="M33 66c10 3 19 1 27-6-3 8-9 14-18 17m-3-26c-3 9-2 17 4 24" fill="none" stroke="#C9A227" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </span><span>Jordan Can Refer You</span></a>
       <span class="location">Veteran-owned · Phoenix, Arizona</span>
     </header>
     <main id="main-content">
@@ -176,16 +188,16 @@
             <h3>SRP customer assistance</h3>
             <p>SRP account information and possible bill-assistance pathways for eligible customers.</p>
             <p><strong>Eligibility:</strong> Depends on the assistance option and account; confirm current terms with SRP.</p>
-            <a class="source-link" href="https://www.srpnet.com/account/assistance" target="_blank" rel="noopener noreferrer">Official site: SRP Assistance ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <a class="source-link" href="https://www.srpnet.com/customer-service/billing/assistance-programs" target="_blank" rel="noopener noreferrer">Official site: SRP Assistance Programs ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> Verification Required — updated link target; live source could not be reached to confirm it.</p>
           </article>
           <article class="resource-card" data-category="phoenix family" data-search="Valley Metro bus light rail reduced fare transportation">
             <span class="category">Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Valley Metro fares and reduced-fare programs</h3>
             <p>Public transit fare information for buses and light rail, including information about reduced-fare programs.</p>
             <p><strong>Eligibility:</strong> Reduced fares require qualifying status and any required proof; check Valley Metro's current rules.</p>
-            <a class="source-link" href="https://www.valleymetro.org/fares/reduced-fare-programs" target="_blank" rel="noopener noreferrer">Official site: Valley Metro ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public transit information.<br><strong>Expiration:</strong> Not applicable; fares and eligibility may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <a class="source-link" href="https://www.valleymetro.org/fares" target="_blank" rel="noopener noreferrer">Official site: Valley Metro Fares ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public transit information.<br><strong>Expiration:</strong> Not applicable; fares and eligibility may change.<br><strong>Last verified:</strong> Verification Required — linked to official fares landing page; reduced-fare details could not be live-checked.</p>
           </article>
           <article class="resource-card" data-category="phoenix gigs" data-search="AZ at Work Arizona employment workforce training job search">
             <span class="category">Phoenix Community · Gigs and Employment</span><br><span class="kind">Free public resource</span>
@@ -268,6 +280,14 @@
             <a class="source-link" href="https://connectveterans.org/" target="_blank" rel="noopener noreferrer">Official site: Be Connected ↗</a>
             <p class="metadata"><strong>Referral disclosure:</strong> No compensation; community support resource.<br><strong>Expiration:</strong> Not applicable; services may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
           </article>
+          <article class="resource-card" data-category="veterans family" data-search="Veterans Crisis Line 988 press 1 call text 838255 mental health crisis">
+            <span class="category">Veterans · Family Help</span><br><span class="kind">Free public crisis support</span>
+            <h3>Veterans Crisis Line</h3>
+            <p>Call <a href="tel:988">988</a>, then press <strong>1</strong>, to reach the Veterans Crisis Line. You can also text <a href="sms:838255">838255</a> or use the official site. If there is immediate danger, call 911.</p>
+            <p><strong>Eligibility:</strong> Veterans, service members, National Guard and Reserve members, and people who support them can contact the line.</p>
+            <a class="source-link" href="https://www.veteranscrisisline.net/" target="_blank" rel="noopener noreferrer">Official site: Veterans Crisis Line ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; free crisis support.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Phone instructions supplied in request; official site could not be live-checked from this environment.</p>
+          </article>
 
           <article class="resource-card" data-category="family phoenix" data-search="Arizona DES SNAP food assistance nutrition">
             <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
@@ -318,23 +338,26 @@
             <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public library resource.<br><strong>Expiration:</strong> Not applicable; course schedules change.<br><strong>Last verified:</strong> Verification Required — link supplied 2026-12-18; current courses not independently checked.</p>
           </article>
 
-          <article class="resource-card" data-category="money" data-search="SoFi banking bank money referral bonus four hundred dollars">
+          <aside class="notice" aria-label="Referral disclosure">
+            <p><strong>Referral disclosure:</strong> The links in this money-and-referrals section are referral links. Jordan may receive compensation or another benefit when you use one. We have not verified the current offer terms or compensation amount; you can choose the provider's official site link instead.</p>
+          </aside>
+          <article class="resource-card" data-category="money" data-search="SoFi banking bank money referral">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
             <h3>SoFi banking</h3>
-            <p>The supplied listing describes a bank referral offer of “up to $400.” That amount and offer terms have not been independently verified; no bonus is guaranteed.</p>
+            <p>Referral offer details and requirements are not independently verified. No bonus or reward amount is claimed here.</p>
             <p><strong>Eligibility:</strong> Verification Required — check current product, account, qualifying actions, and offer terms with SoFi.</p>
             <a class="source-link" href="https://www.sofi.com/invite/money?gcp=6f9260f0-c99a-4f3b-aa51-400d6eb27028&amp;isAliasGcp=false&amp;siid=2ff90a93-8fe7-4e16-ba68-13b5a4aa60fb" target="_blank" rel="noopener noreferrer">Open supplied SoFi referral link ↗</a><br>
             <a class="source-link" href="https://www.sofi.com/" target="_blank" rel="noopener noreferrer">Official site: SoFi ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Link and “up to $400” wording supplied 2026-12-18; not independently verified.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="SoFi Invest stocks free stock investment referral">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
             <h3>SoFi Invest</h3>
-            <p>The supplied listing says “Win up to $1,500 in free stock.” This user-provided claim and its conditions have not been independently verified; no value is guaranteed.</p>
+            <p>Referral offer details and requirements are not independently verified. No stock or reward amount is claimed here.</p>
             <p><strong>Eligibility:</strong> Verification Required — check current account, investment, qualifying actions, and offer terms with SoFi.</p>
             <a class="source-link" href="https://www.sofi.com/invite/invest?gcp=783baed7-8a53-439e-bb77-0b77ba3e76f9&amp;isAliasGcp=false&amp;siid=1f425457-8466-4564-88f4-4b71f64545d4" target="_blank" rel="noopener noreferrer">Open supplied SoFi Invest referral link ↗</a><br>
             <a class="source-link" href="https://www.sofi.com/invest/" target="_blank" rel="noopener noreferrer">Official site: SoFi Invest ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Link and “up to $1,500” wording supplied 2026-12-18; not independently verified.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Desert Financial Credit Union bank referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -342,7 +365,7 @@
             <p><strong>Eligibility:</strong> Verification Required — review account-specific membership and offer criteria with the credit union.</p>
             <a class="source-link" href="https://openaccount.desertfinancial.com/?RAF=UJxdEIlzVh7un7pesPN5qoOq%2b9Y88EtzE1MzA5b54s9lddxTh%2fmLsmCh68zok7auiYBxhsqQHvpOS0%2fQ9g7ynkQ9ztoMT1QwpoDpczRE%2fV2xKX6jUJUlo9V7k%2bnPNRU%2bXIO%2b6nyzsSweE5LUi%2fKabY7fknV8xfHTo7EnjWPKhZHdPPVFGRO96ddjNtOAiM0%2bFaHEVLLt99jwDwykz%2fajJGhKsXqFDleK5zEYsyZnZ067fgxmGa1EsM%2beGXxem5XD%2fW%2fmoONlgK6z%2fgKw8e1Ep7qiSa0njTtnT7KXlT61OtlVbVL%2fOagYXhGEzRbStrIFymfZmEs6NTagWd45tI84SCUXp4MC41RpwZKuJ6rENrT2uEZ1S7Mj%2bPP8mJoPALRA7DwRMdFfXAGuTWlO1X27QpLTNqmJXxIA9HxeGlOzNlk%3d&amp;utm_campaign=refer-a-friend&amp;utm_medium=referral&amp;utm_source=refer-a-friend-widget" target="_blank" rel="noopener noreferrer">Open supplied Desert Financial referral link ↗</a><br>
             <a class="source-link" href="https://www.desertfinancial.com/" target="_blank" rel="noopener noreferrer">Official site: Desert Financial ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Robinhood investing brokerage referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -350,7 +373,7 @@
             <p><strong>Eligibility:</strong> Verification Required — check account, location, age, and offer rules with the provider.</p>
             <a class="source-link" href="https://join.robinhood.com/jordanb6363" target="_blank" rel="noopener noreferrer">Open supplied Robinhood referral link ↗</a><br>
             <a class="source-link" href="https://robinhood.com/" target="_blank" rel="noopener noreferrer">Official site: Robinhood ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Acorns investing savings referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -358,7 +381,7 @@
             <p><strong>Eligibility:</strong> Verification Required — check product fees, account terms, and offer eligibility with the provider.</p>
             <a class="source-link" href="https://acorns.com/share/?shareable_code=H3Q8E9W&amp;first_name=Jordan&amp;friend_reward=5" target="_blank" rel="noopener noreferrer">Open supplied Acorns referral link ↗</a><br>
             <a class="source-link" href="https://www.acorns.com/" target="_blank" rel="noopener noreferrer">Official site: Acorns ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Stash investing bank referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -366,7 +389,7 @@
             <p><strong>Eligibility:</strong> Verification Required — confirm product, account, age, and offer rules with the provider.</p>
             <a class="source-link" href="https://www.stash.com/party/referral?stash_code_v2=sp30c5cr30f30c2-CDvKHbBWRY" target="_blank" rel="noopener noreferrer">Open supplied Stash referral link ↗</a><br>
             <a class="source-link" href="https://www.stash.com/" target="_blank" rel="noopener noreferrer">Official site: Stash ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Bilt rent rewards referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -374,7 +397,7 @@
             <p><strong>Eligibility:</strong> Verification Required — confirm current product and account terms with the provider.</p>
             <a class="source-link" href="https://www.bilt.com/card?invite=GQPUUFX3" target="_blank" rel="noopener noreferrer">Open supplied Bilt referral link ↗</a><br>
             <a class="source-link" href="https://www.bilt.com/" target="_blank" rel="noopener noreferrer">Official site: Bilt ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Fetch rewards shopping referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -382,7 +405,7 @@
             <p><strong>Eligibility:</strong> Verification Required — review current app, account, and reward terms with the provider.</p>
             <a class="source-link" href="https://referral.fetch.com/vvv3/share?code=6GTNPD" target="_blank" rel="noopener noreferrer">Open supplied Fetch referral link ↗</a><br>
             <a class="source-link" href="https://www.fetch.com/" target="_blank" rel="noopener noreferrer">Official site: Fetch ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Upside gas savings referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -390,7 +413,7 @@
             <p><strong>Eligibility:</strong> Verification Required — confirm participating locations, account rules, and current offer terms.</p>
             <a class="source-link" href="https://upside.app.link/W7CuI4cVs8b" target="_blank" rel="noopener noreferrer">Open supplied Upside referral link ↗</a><br>
             <a class="source-link" href="https://www.upside.com/" target="_blank" rel="noopener noreferrer">Official site: Upside ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Ibotta shopping cash back referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -398,7 +421,7 @@
             <p><strong>Eligibility:</strong> Verification Required — check current account and offer terms with the provider.</p>
             <a class="source-link" href="https://ibotta.onelink.me/iUfE/8cc13c64?friend_code=dxsppbt" target="_blank" rel="noopener noreferrer">Open supplied Ibotta referral link ↗</a><br>
             <a class="source-link" href="https://www.ibotta.com/" target="_blank" rel="noopener noreferrer">Official site: Ibotta ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Honey PayPal browser shopping rewards referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -406,7 +429,7 @@
             <p><strong>Eligibility:</strong> Verification Required — confirm current product, account, and offer rules with the provider.</p>
             <a class="source-link" href="https://joinhoney.com/ref/op4buld" target="_blank" rel="noopener noreferrer">Open supplied Honey referral link ↗</a><br>
             <a class="source-link" href="https://www.joinhoney.com/" target="_blank" rel="noopener noreferrer">Official site: Honey ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Rakuten shopping cashback referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -414,7 +437,7 @@
             <p><strong>Eligibility:</strong> Verification Required — check current membership, eligible purchases, and offer rules.</p>
             <a class="source-link" href="https://www.rakuten.com/r/JBROCK479" target="_blank" rel="noopener noreferrer">Open supplied Rakuten referral link ↗</a><br>
             <a class="source-link" href="https://www.rakuten.com/" target="_blank" rel="noopener noreferrer">Official site: Rakuten ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="Klarna payments shopping referral offer verification required">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -422,7 +445,7 @@
             <p><strong>Eligibility:</strong> Verification Required — review current product, approval, fees, and offer terms with the provider.</p>
             <a class="source-link" href="https://l.klarna.com/22XC/invite_tpquHnOHqOA4X4YN" target="_blank" rel="noopener noreferrer">Open supplied Klarna referral link ↗</a><br>
             <a class="source-link" href="https://www.klarna.com/" target="_blank" rel="noopener noreferrer">Official site: Klarna ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Referral URL supplied; whether Jordan receives compensation and the applicable disclosure are Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
           </article>
 
           <article class="resource-card" data-category="connect" data-search="Beacons referral offers Jordan Can Refer You">
