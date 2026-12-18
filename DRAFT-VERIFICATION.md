@@ -1,6 +1,6 @@
 # Muse verification checklist — draft only
 
-This draft is on `resource-hub-draft`; it is not approved for publication. The production `main` branch has not been changed. Do not merge or publish it without Muse verification and Jordan's explicit approval.
+Jordan approved publication with the verification notices intact on 2026-12-18. The outstanding verification items below remain open; do not present draft details as verified or remove the notices until they are completed.
 
 ## What Muse needs to verify
 
@@ -20,12 +20,12 @@ This draft is on `resource-hub-draft`; it is not approved for publication. The p
 - [ ] For each resource card, replace the draft verification note with a true last-verified date only after personally checking the source. Never convert the draft assembly date (2026-12-18) into a claim that the source was verified.
 - [ ] Confirm public-service cards remain clearly identified as free public resources and separate from any compensated referral. Ensure disclosure appears adjacent to every tracked referral link and describes any material connection accurately.
 - [ ] Have BEAM review Beacons offer/link wording. Recommended reciprocal Beacons button: **Explore Our Full Phoenix & Veteran Resource Hub**, linking to <https://jordancanreferu.github.io/>.
-- [ ] Add the exact Jordan-provided `parrot-logo.png` once the original image file is available. The CDN could not be fetched, no substitute artwork was generated, and the header image has been omitted rather than leaving a CDN dependency. Then add local favicon and Open Graph image references and visually confirm them.
+- [x] Add the supplied `parrot-logo.png` as the homepage hero image, favicon, and Open Graph/Twitter share image. The asset was present on `main`; the live deployment still needs visual confirmation.
 - [ ] Check the directory on a narrow phone viewport and desktop: no horizontal overflow, usable category controls, visible keyboard focus, readable text, links reachable by keyboard, search results announced, and all seven categories work.
 - [ ] Test the search with terms such as “housing,” “food,” “VA,” “SoFi,” and “jobs”; test no-result messaging and category/search combinations.
 - [ ] Check browser console/network errors and verify the existing Google verification file remains unchanged. Confirm sitemap lists the new page and only canonical production URLs.
 - [ ] Check all social/profile, email, Beacons, internal, and official-provider links manually; the authoring environment could not resolve external sites during this draft.
-- [ ] Review the final draft changes and summary with Jordan. Publish only after Jordan's explicit approval through the normal release process.
+- [x] Review the final draft changes and summary with Jordan. Jordan explicitly approved publication with verification notices intact on 2026-12-18.
 
 ## Current known limitations
 
@@ -34,6 +34,6 @@ This draft is on `resource-hub-draft`; it is not approved for publication. The p
 - Referral URLs were supplied by Jordan's Dec 18, 2026 list and are present on the draft only. The SoFi reward amounts were removed pending official verification.
 - Jordan named additional public-resource listings for Beacons tabs `localveteranhelp` and `phoenixfamilyhelp`. The requested names are added, but their precise Beacons links and the candidate provider URLs still need Muse's live check.
 - Visible draft-verification notices remain because live verification has not occurred; remove or replace them only after Muse completes the checklist.
-- The requested original `parrot-logo.png` asset was not attached as a file, and the supplied CDN source could not be downloaded. No generated substitute has been used.
+- The parrot asset is integrated, but its deployed appearance has not yet been confirmed.
 - Resource links and program descriptions are draft starting points. Verify each link and detail before publication.
 - This checklist is for human verification; no Muse review or Jordan approval has happened yet.
