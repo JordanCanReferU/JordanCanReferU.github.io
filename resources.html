@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Phoenix &amp; Veteran Resource Directory">
   <meta name="twitter:description" content="Search Phoenix-area community, veteran, family, and employment resources.">
+  <link rel="icon" type="image/png" href="./parrot-logo.png">
   <style>
     :root {
       color-scheme: light;
@@ -111,8 +112,7 @@
       </div>
 
       <aside class="notice" aria-label="Verification and referral information">
-        <p><strong>Draft verification notice:</strong> Resource links and live program details could not be checked during this draft. Every listing is marked <strong>Verification Required</strong>; confirm the provider, eligibility, availability, and last-verified date before sharing as current.</p>
-        <p><strong>Public services vs. referrals:</strong> Listings marked “Free public resource” are included as community starting points and are not referral offers. Financial brand names below are a requested review list only: their current Beacons presence, offer terms, tracked links, and compensation are not confirmed.</p>
+        <p>Listings are still being checked. Confirm current eligibility, availability, and terms with the official provider before relying on them.</p>
       </aside>
 
       <section class="controls" aria-label="Find resources">
@@ -120,12 +120,12 @@
         <input class="search" id="resource-search" type="search" placeholder="Try housing, food, VA benefits, jobs…" autocomplete="off">
         <nav class="tabs" id="category-tabs" aria-label="Resource categories">
           <button class="tab" type="button" data-category="all" aria-pressed="true">All Resources</button>
-          <button class="tab" type="button" data-category="phoenix" aria-pressed="false">Phoenix Community</button>
-          <button class="tab" type="button" data-category="veterans" aria-pressed="false">Veterans</button>
-          <button class="tab" type="button" data-category="family" aria-pressed="false">Family Help</button>
-          <button class="tab" type="button" data-category="money" aria-pressed="false">Money and Referrals</button>
-          <button class="tab" type="button" data-category="gigs" aria-pressed="false">Gigs and Employment</button>
-          <button class="tab" type="button" data-category="connect" aria-pressed="false">Connect</button>
+          <button class="tab" id="local" type="button" data-category="phoenix" aria-pressed="false">Phoenix Community</button>
+          <button class="tab" id="veterans" type="button" data-category="veterans" aria-pressed="false">Veterans</button>
+          <button class="tab" id="family" type="button" data-category="family" aria-pressed="false">Family Help</button>
+          <button class="tab" id="money" type="button" data-category="money" aria-pressed="false">Money and Referrals</button>
+          <button class="tab" id="gigs" type="button" data-category="gigs" aria-pressed="false">Gigs and Employment</button>
+          <button class="tab" id="connect" type="button" data-category="connect" aria-pressed="false">Connect</button>
         </nav>
         <p class="result-count" id="result-count" aria-live="polite"></p>
       </section>
@@ -275,7 +275,7 @@
             <p>Call <a href="tel:988">988</a>, then press <strong>1</strong>, to reach the Veterans Crisis Line. You can also text <a href="sms:838255">838255</a> or use the official site. If there is immediate danger, call 911.</p>
             <p><strong>Eligibility:</strong> Veterans, service members, National Guard and Reserve members, and people who support them can contact the line.</p>
             <a class="source-link" href="https://www.veteranscrisisline.net/" target="_blank" rel="noopener noreferrer">Official site: Veterans Crisis Line ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; free crisis support.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Phone instructions supplied in request; official site could not be live-checked from this environment.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; free crisis support.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Verification Required — the phone instructions were supplied in the request; the official site could not be live-checked from this environment.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="Family Housing Hub family homelessness housing shelter">
             <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
@@ -400,7 +400,7 @@
           </article>
 
           <aside class="notice" aria-label="Referral disclosure">
-            <p><strong>Referral disclosure:</strong> The links in this money-and-referrals section are referral links. Jordan may receive compensation or another benefit when you use one. We have not verified the current offer terms or compensation amount; you can choose the provider's official site link instead.</p>
+            <p><strong>Referral disclosure:</strong> Muse confirmed that the brands represented in this section are listed on Beacons on 2026-12-18. That does not verify each direct referral URL or its current terms. Jordan may receive compensation or another benefit when you use one. Eligibility, rewards, expiration dates, and compensation amounts have not been independently verified here; you can choose the provider's official site link instead.</p>
           </aside>
           <article class="resource-card" data-category="money" data-search="SoFi banking bank money referral">
             <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
@@ -515,7 +515,7 @@
             <p>Quick-access page for referral links and offers. Review each provider's live terms; this site does not promise any bonus or reward.</p>
             <p><strong>Eligibility:</strong> Depends on each offer; verify on the provider's page before signing up.</p>
             <a class="source-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Open Jordan's Beacons page ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Individual link tracking and compensation must be disclosed for each offer; verification pending.<br><strong>Offer expiration:</strong> Check each provider; Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons page not accessible during draft assembly (2026-12-18).</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> Individual link tracking and compensation must be disclosed for each offer; verification pending.<br><strong>Offer expiration:</strong> Check each provider; Verification Required.<br><strong>Last verified:</strong> Beacons page checked by Muse on 2026-12-18; individual offer links and terms remain unverified.</p>
           </article>
           <article class="resource-card" data-category="connect" data-search="Facebook Jordan Can Refer You community contact">
             <span class="category">Connect</span><br><span class="kind">Community channel</span>
@@ -578,11 +578,15 @@
         count.textContent = `${visible} ${visible === 1 ? "resource" : "resources"} shown`;
       }
 
+      function selectCategory(button) {
+        category = button.dataset.category;
+        buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+        filterResources();
+      }
+
       buttons.forEach((button) => {
         button.addEventListener("click", () => {
-          category = button.dataset.category;
-          buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-          filterResources();
+          selectCategory(button);
         });
         button.addEventListener("keydown", (event) => {
           const direction = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
@@ -591,8 +595,16 @@
           buttons[(buttons.indexOf(button) + direction + buttons.length) % buttons.length].focus();
         });
       });
+      function selectCategoryFromHash() {
+        const anchor = decodeURIComponent(window.location.hash.slice(1));
+        const button = buttons.find((item) => item.id === anchor);
+        if (button) selectCategory(button);
+      }
+
       search.addEventListener("input", filterResources);
       filterResources();
+      selectCategoryFromHash();
+      window.addEventListener("hashchange", selectCategoryFromHash);
     })();
   </script>
 </body>

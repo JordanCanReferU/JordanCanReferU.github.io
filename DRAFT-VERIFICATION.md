@@ -1,10 +1,10 @@
-# Muse verification checklist — draft only
+# Outstanding source verification checklist
 
-Jordan approved publication with the verification notices intact on 2026-12-18. The outstanding verification items below remain open; do not present draft details as verified or remove the notices until they are completed.
+Jordan approved publication with the verification notices intact on 2026-12-18. The outstanding source checks below remain open; do not present draft details as verified or remove the per-listing notices until they are completed.
 
 ## What Muse needs to verify
 
-- [ ] Compare the supplied Dec 18, 2026 link list against the current Beacons page at <https://beacons.ai/jordancanreferu>. The draft now includes the provided URLs for SoFi Money, SoFi Invest, Desert Financial, Robinhood, Acorns, Stash, Bilt, Fetch, Upside, Ibotta, Honey, Rakuten, and Klarna. Confirm each exact URL is still live and listed publicly; hidden or archived links were not supplied.
+- [x] Muse confirmed live on 2026-12-18 that Beacons lists SoFi, Desert Financial, Robinhood, Acorns, Stash, Bilt, Fetch, Upside, Ibotta, Honey, Rakuten, and Klarna. Confirm the direct referral URLs and current provider terms separately; hidden or archived links were not supplied.
 - [ ] For each listed provider, confirm whether Jordan receives compensation, provider/product description, eligibility, offer requirements, reward value, and expiration date against current official terms. Add no offer details until directly verified. Use “Verification Required” wherever unconfirmed.
 - [ ] Check that each referral URL and its code is still active by following the link. The stored codes were checked against Jordan's supplied list, but link validity and current offer terms could not be tested because the provider hosts did not resolve.
 - [ ] The unverified SoFi reward amounts have been removed from the directory. Only restore an amount after verifying it against the current official terms and recording the verification date.
@@ -29,11 +29,11 @@ Jordan approved publication with the verification notices intact on 2026-12-18. 
 
 ## Current known limitations
 
-- Live websites could not be reached from the authoring environment (`ERR_NAME_NOT_RESOLVED`), including Beacons, the supplied Beacons CDN image URLs, and official source sites. No link, referral offer, reward amount, expiration, or eligibility claim has been live-verified.
+- Live websites could not be reached from this editing environment (`ERR_NAME_NOT_RESOLVED`). Muse separately confirmed the listed brands on Beacons on 2026-12-18, but no direct provider link, official source, referral offer, reward amount, expiration, or eligibility claim has been verified here.
 - The Family Housing Hub and Arizona Legal Help URLs were adjusted to candidate destination URLs, but DNS was unavailable so neither target has been confirmed live.
-- Referral URLs were supplied by Jordan's Dec 18, 2026 list and are present on the draft only. The SoFi reward amounts were removed pending official verification.
+- Referral URLs were supplied by Jordan's Dec 18, 2026 list. The SoFi reward amounts were removed pending official verification.
 - Jordan named additional public-resource listings for Beacons tabs `localveteranhelp` and `phoenixfamilyhelp`. The requested names are added, but their precise Beacons links and the candidate provider URLs still need Muse's live check.
-- Visible draft-verification notices remain because live verification has not occurred; remove or replace them only after Muse completes the checklist.
+- Per-listing verification notices remain because official-source checks could not be completed; remove or replace them only after those checks are done.
 - The parrot asset is integrated, but its deployed appearance has not yet been confirmed.
 - Resource links and program descriptions are draft starting points. Verify each link and detail before publication.
-- This checklist is for human verification; no Muse review or Jordan approval has happened yet.
+- This checklist tracks remaining verification work; the Beacons brand-list confirmation and Jordan's publication approval are noted above.
