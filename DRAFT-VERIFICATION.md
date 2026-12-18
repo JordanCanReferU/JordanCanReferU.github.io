@@ -10,7 +10,8 @@ This draft is on `resource-hub-draft`; it is not approved for publication. The p
 - [ ] Review the directory's affirmative referral disclosure: “These are referral links. Jordan may receive compensation or another benefit when you use one.” Confirm this accurately describes every link and revise if Jordan's compensation arrangement differs.
 - [ ] Confirm the updated SRP assistance and Valley Metro fares URLs open the right current information. Their domains could not be resolved during this draft; the revised destinations have not been independently confirmed.
 - [ ] Verify the Veterans Crisis Line contact details: call 988 then press 1, text 838255, and the eligibility/access statement. The official page could not be reached from this environment.
-- [ ] Compare Beacons for any veteran- or family-specific live items not in the supplied Dec 18 list. Those additional listing names and URLs were not available in the supplied data; add only after receiving and checking their current public links and terms.
+- [ ] Verify the added veteran/family listings requested for the Beacons `localveteranhelp` and `phoenixfamilyhelp` tabs: Family Housing Hub, CASS, PHX C.A.R.E.S., Arizona Military Family Relief Fund, AHCCCS, Arizona legal aid, LIHEAP, Salvation Army Metro Phoenix, and Arizona food help.
+- [ ] Confirm the exact live Beacons URL for each requested listing and whether the link is a public service or compensated referral. The current directory points to candidate official sources, not verified Beacons links; check URLs and descriptions before publication.
 - [ ] Independently open every public-service source link in `resources.html`; verify it is the official provider page, the page still exists, and the description, service area, eligibility wording, contact details, and application path are accurate.
 - [ ] Confirm Arizona and Phoenix contact pathways for 211, City of Phoenix and Maricopa County services, housing, utility support, food assistance, transportation, education, and workforce programs. Check for emergency instructions and avoid implying guaranteed availability.
 - [ ] Verify VA benefits, health-care enrollment, GI Bill, homeless-veteran services and phone number, federal veteran employment services, Arizona Department of Veterans' Services, and Be Connected information.
@@ -28,6 +29,7 @@ This draft is on `resource-hub-draft`; it is not approved for publication. The p
 
 - Live websites could not be reached from the authoring environment (`ERR_NAME_NOT_RESOLVED`), including Beacons, the supplied Beacons CDN image URLs, and official source sites. No link, referral offer, reward amount, expiration, or eligibility claim has been live-verified.
 - Referral URLs were supplied by Jordan's Dec 18, 2026 list and are present on the draft only. The SoFi reward amounts were removed pending official verification.
+- Jordan named additional public-resource listings for Beacons tabs `localveteranhelp` and `phoenixfamilyhelp`. The requested names are added, but their precise Beacons links and the candidate provider URLs still need Muse's live check.
 - Visible draft-verification notices remain because live verification has not occurred; remove or replace them only after Muse completes the checklist.
 - Resource links and program descriptions are draft starting points. Verify each link and detail before publication.
 - This checklist is for human verification; no Muse review or Jordan approval has happened yet.
