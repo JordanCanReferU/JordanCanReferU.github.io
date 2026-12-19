@@ -1,39 +1,41 @@
-# Outstanding source verification checklist
+# Resource verification status
 
-Jordan approved publication with the verification notices intact on 2026-12-18. The outstanding source checks below remain open; do not present draft details as verified or remove the per-listing notices until they are completed.
+Muse reported live review of all 50 directory listings on 2026-12-18 from an environment with working DNS. The repository exports record the reviewed listings and data gaps: `resources-export.csv` and `resources-export.json`.
 
-## What Muse needs to verify
+## Status and follow-up
 
-- [x] Muse confirmed live on 2026-12-18 that Beacons lists SoFi, Desert Financial, Robinhood, Acorns, Stash, Bilt, Fetch, Upside, Ibotta, Honey, Rakuten, and Klarna. Confirm the direct referral URLs and current provider terms separately; hidden or archived links were not supplied.
-- [ ] For each listed provider, confirm whether Jordan receives compensation, provider/product description, eligibility, offer requirements, reward value, and expiration date against current official terms. Add no offer details until directly verified. Use “Verification Required” wherever unconfirmed.
-- [ ] Check that each referral URL and its code is still active by following the link. The stored codes were checked against Jordan's supplied list, but link validity and current offer terms could not be tested because the provider hosts did not resolve.
-- [ ] The unverified SoFi reward amounts have been removed from the directory. Only restore an amount after verifying it against the current official terms and recording the verification date.
+- 42 listings have `last_checked: 2026-12-18` and status `Muse live check reported 2026-12-18` in both exports.
+- Eight listings need Muse/Beam follow-up: Arizona DES Nutrition Assistance (SNAP), Arizona DES Family Assistance, Contact Jordan, SoFi Invest, Stash, Klarna, Ibotta, and Acorns.
+- The only referral-note cards are SoFi Invest, Stash, Klarna, Ibotta, and Acorns. Each says: “Referral link supplied; check current terms with the provider.” Acorns also needs Jordan's visual check because extracted landing text showed “invalid referral code” near the code field.
+- Unknown audience, joiner benefit, and required steps remain blank in the exports. The proposed Beacons tab mappings are flagged for Muse/Beam confirmation.
+- No reward amount has been added. Confirm current eligibility and terms with providers.
+- [x] No offer amounts have been added to the directory.
 - [ ] Review the directory's affirmative referral disclosure: “These are referral links. Jordan may receive compensation or another benefit when you use one.” Confirm this accurately describes every link and revise if Jordan's compensation arrangement differs.
-- [ ] Confirm the SRP assistance and Valley Metro fares URLs open the right current information. Their domains could not be resolved during this draft; the destinations have not been independently confirmed.
-- [ ] Confirm the Family Housing Hub (`https://www.fhhub.org/`), Arizona Legal Help (`https://azlawhelp.org/`), and Be Connected (`https://connectveterans.org/bcaz`) destinations resolve to the intended current services.
-- [ ] Verify the Veterans Crisis Line contact details: call 988 then press 1, text 838255, and the eligibility/access statement. The official page could not be reached from this environment.
-- [ ] Verify the added veteran/family listings requested for the Beacons `localveteranhelp` and `phoenixfamilyhelp` tabs: Family Housing Hub, CASS, PHX C.A.R.E.S., Arizona Military Family Relief Fund, AHCCCS, Arizona legal aid, LIHEAP, Salvation Army Metro Phoenix, and Arizona food help.
-- [ ] Confirm the exact live Beacons URL for each requested listing and whether the link is a public service or compensated referral. The names were supplied, but exact Beacons item URLs were not; the current directory points to candidate official sources, not verified Beacons links. Check URLs and descriptions before publication.
-- [ ] Independently open every public-service source link in `resources.html`; verify it is the official provider page, the page still exists, and the description, service area, eligibility wording, contact details, and application path are accurate.
-- [ ] Confirm Arizona and Phoenix contact pathways for 211, City of Phoenix and Maricopa County services, housing, utility support, food assistance, transportation, education, and workforce programs. Check for emergency instructions and avoid implying guaranteed availability.
-- [ ] Verify VA benefits, health-care enrollment, GI Bill, homeless-veteran services and phone number, federal veteran employment services, Arizona Department of Veterans' Services, and Be Connected information.
-- [ ] For each resource card, replace the draft verification note with a true last-verified date only after personally checking the source. Never convert the draft assembly date (2026-12-18) into a claim that the source was verified.
+- [x] Muse's live review reported the 50 listing destinations on 2026-12-18. The updated SRP and Maricopa County links are recorded in `resources.html`.
+- [x] Muse's live review covered the 50 listing destinations, including Family Housing Hub, Arizona Legal Help, Be Connected, Veterans Crisis Line, veteran/family resources, Arizona/Phoenix services, and VA resources on 2026-12-18.
+- Proposed Beacons tab mappings remain flagged for Muse/Beam confirmation in the exports; do not treat mappings as live-confirmed.
+- [x] Muse-checked listings are dated 2026-12-18. Unchecked listing dates and unconfirmed export fields remain blank.
 - [ ] Confirm public-service cards remain clearly identified as free public resources and separate from any compensated referral. Ensure disclosure appears adjacent to every tracked referral link and describes any material connection accurately.
 - [ ] Have BEAM review Beacons offer/link wording. Recommended reciprocal Beacons button: **Explore Our Full Phoenix & Veteran Resource Hub**, linking to <https://jordancanreferu.github.io/>.
 - [x] Add the supplied `parrot-logo.png` as the homepage hero image, favicon, and Open Graph/Twitter share image. The asset was present on `main`; the live deployment still needs visual confirmation.
-- [ ] Check the directory on a narrow phone viewport and desktop: no horizontal overflow, usable category controls, visible keyboard focus, readable text, links reachable by keyboard, search results announced, and all seven categories work.
-- [ ] Test the search with terms such as “housing,” “food,” “VA,” “SoFi,” and “jobs”; test no-result messaging and category/search combinations.
-- [ ] Check browser console/network errors and verify the existing Google verification file remains unchanged. Confirm sitemap lists the new page and only canonical production URLs.
-- [ ] Check all social/profile, email, Beacons, internal, and official-provider links manually; the authoring environment could not resolve external sites during this draft.
-- [x] Review the final draft changes and summary with Jordan. Jordan explicitly approved publication with verification notices intact on 2026-12-18.
+- [x] Check desktop and 390px mobile layouts for horizontal overflow; both fit the viewport.
+- [x] Check internal links/anchors, the directory redirect, search/category filtering, empty state, browser console, and `git diff --check`.
+- [x] Confirm the Google verification file, sitemap, favicon, share image, and local logo asset remain present.
+- External listing destinations were reported live-checked by Muse on 2026-12-18.
+- Do not merge or publish without Jordan's approval.
 
-## Current known limitations
+## Applied resource link updates
 
-- Live websites could not be reached from this editing environment (`ERR_NAME_NOT_RESOLVED`). Muse separately confirmed the listed brands on Beacons on 2026-12-18, but no direct provider link, official source, referral offer, reward amount, expiration, or eligibility claim has been verified here.
-- The Family Housing Hub and Arizona Legal Help URLs were adjusted to candidate destination URLs, but DNS was unavailable so neither target has been confirmed live.
-- Referral URLs were supplied by Jordan's Dec 18, 2026 list. The SoFi reward amounts were removed pending official verification.
-- Jordan named additional public-resource listings for Beacons tabs `localveteranhelp` and `phoenixfamilyhelp`. The requested names are added, but their precise Beacons links and the candidate provider URLs still need Muse's live check.
-- Per-listing verification notices remain because official-source checks could not be completed; remove or replace them only after those checks are done.
-- The parrot asset is integrated, but its deployed appearance has not yet been confirmed.
-- Resource links and program descriptions are draft starting points. Verify each link and detail before publication.
-- This checklist tracks remaining verification work; the Beacons brand-list confirmation and Jordan's publication approval are noted above.
+- Maricopa County Human Services: `https://www.maricopa.gov/5883/Apply-for-Help`
+- SRP assistance: `https://www.srpnet.com/customer-service/residential-electric/financial-assistance`
+- PHX C.A.R.E.S.: `https://www.phoenix.gov/administration/departments/homeless-solutions/coordinated-homeless-response.html`
+- Arizona Military Family Relief Fund: `https://dvs.az.gov/services/financial-assistance/military-family-relief-fund`
+- LIHEAP: `https://des.az.gov/services/basic-needs/shelter-housing/utility-assistance/liheap-faqs`
+
+PHX C.A.R.E.S. is described as the City's encampment reporting/outreach system, not a walk-in help desk. The page carries the requested one-line note: “Links last checked Dec 18, 2026; confirm eligibility and terms with each provider.”
+
+## Repository checks
+
+PR #2's existing fixes remain in place: the `directory.html` redirect, homepage anchors, widened disclosure, seal overlap adjustment, Beacons copy cleanup, and `check_links.py`. The Google Search Console verification file and `sitemap.xml` remain at the repository root.
+
+Desktop/mobile layout, internal links and anchors, browser console, and `git diff --check` passed locally on the PR branch. Do not merge or publish without Jordan's approval.
