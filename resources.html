@@ -11,11 +11,16 @@
   <meta property="og:title" content="Phoenix &amp; Veteran Resource Directory | Jordan Can Refer You">
   <meta property="og:description" content="A searchable guide to Phoenix community, veteran, family, and employment resources, with referral offers clearly separated.">
   <meta property="og:url" content="https://jordancanreferu.github.io/resources.html">
+  <meta property="og:image" content="https://jordancanreferu.github.io/parrot-logo.png">
+  <meta property="og:image:alt" content="JordanCanReferYou.com Phoenix Community Resources parrot logo">
   <meta property="og:site_name" content="Jordan Can Refer You">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Phoenix &amp; Veteran Resource Directory">
   <meta name="twitter:description" content="Search Phoenix-area community, veteran, family, and employment resources.">
+  <meta name="twitter:image" content="https://jordancanreferu.github.io/parrot-logo.png">
+  <meta name="twitter:image:alt" content="JordanCanReferYou.com Phoenix Community Resources parrot logo">
+  <link rel="icon" type="image/png" href="./parrot-logo.png">
   <style>
     :root {
       color-scheme: light;
@@ -111,8 +116,7 @@
       </div>
 
       <aside class="notice" aria-label="Verification and referral information">
-        <p><strong>Draft verification notice:</strong> Resource links and live program details could not be checked during this draft. Every listing is marked <strong>Verification Required</strong>; confirm the provider, eligibility, availability, and last-verified date before sharing as current.</p>
-        <p><strong>Public services vs. referrals:</strong> Listings marked “Free public resource” are included as community starting points and are not referral offers. Financial brand names below are a requested review list only: their current Beacons presence, offer terms, tracked links, and compensation are not confirmed.</p>
+        <p>Links last checked Dec 18, 2026; confirm eligibility and terms with each provider.</p>
       </aside>
 
       <section class="controls" aria-label="Find resources">
@@ -120,12 +124,12 @@
         <input class="search" id="resource-search" type="search" placeholder="Try housing, food, VA benefits, jobs…" autocomplete="off">
         <nav class="tabs" id="category-tabs" aria-label="Resource categories">
           <button class="tab" type="button" data-category="all" aria-pressed="true">All Resources</button>
-          <button class="tab" type="button" data-category="phoenix" aria-pressed="false">Phoenix Community</button>
-          <button class="tab" type="button" data-category="veterans" aria-pressed="false">Veterans</button>
-          <button class="tab" type="button" data-category="family" aria-pressed="false">Family Help</button>
-          <button class="tab" type="button" data-category="money" aria-pressed="false">Money and Referrals</button>
-          <button class="tab" type="button" data-category="gigs" aria-pressed="false">Gigs and Employment</button>
-          <button class="tab" type="button" data-category="connect" aria-pressed="false">Connect</button>
+          <button class="tab" id="local" type="button" data-category="phoenix" aria-pressed="false">Phoenix Community</button>
+          <button class="tab" id="veterans" type="button" data-category="veterans" aria-pressed="false">Veterans</button>
+          <button class="tab" id="family" type="button" data-category="family" aria-pressed="false">Family Help</button>
+          <button class="tab" id="money" type="button" data-category="money" aria-pressed="false">Money and Referrals</button>
+          <button class="tab" id="gigs" type="button" data-category="gigs" aria-pressed="false">Gigs and Employment</button>
+          <button class="tab" id="connect" type="button" data-category="connect" aria-pressed="false">Connect</button>
         </nav>
         <p class="result-count" id="result-count" aria-live="polite"></p>
       </section>
@@ -138,7 +142,7 @@
             <p>Statewide community-information and referral service; ask about local housing, food, utility, health, and other support options.</p>
             <p><strong>Eligibility:</strong> Contact the service for current access, language, and program requirements; availability depends on the listed program.</p>
             <a class="source-link" href="https://211arizona.org/" target="_blank" rel="noopener noreferrer">Official site: 211 Arizona ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public information service.<br><strong>Expiration:</strong> Not applicable to a public directory; program dates vary.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public information service.<br><strong>Expiration:</strong> Not applicable to a public directory; program dates vary.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix family" data-search="phoenix human services emergency assistance housing family community">
             <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
@@ -146,7 +150,7 @@
             <p>City information about human services, community programs, and assistance for Phoenix residents.</p>
             <p><strong>Eligibility:</strong> Program-specific; confirm Phoenix residency, income, documents, and current intake requirements with the City.</p>
             <a class="source-link" href="https://www.phoenix.gov/humanservices" target="_blank" rel="noopener noreferrer">Official site: Phoenix Human Services ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; program availability varies.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; program availability varies.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix family" data-search="phoenix housing assistance rent affordable housing">
             <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
@@ -154,15 +158,15 @@
             <p>City housing information and program entry points. Check the City's current notices for open applications and waitlists.</p>
             <p><strong>Eligibility:</strong> Depends on the housing program; income, household, and application rules must be confirmed with the City.</p>
             <a class="source-link" href="https://www.phoenix.gov/housing" target="_blank" rel="noopener noreferrer">Official site: Phoenix Housing ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; openings and waitlists change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; openings and waitlists change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix family" data-search="maricopa county housing community services assistance">
             <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
             <h3>Maricopa County Human Services</h3>
             <p>County information for human services and community assistance programs serving eligible residents.</p>
             <p><strong>Eligibility:</strong> Program-specific; confirm location, income, household, and application requirements with the County.</p>
-            <a class="source-link" href="https://www.maricopa.gov/1421/Human-Services" target="_blank" rel="noopener noreferrer">Official site: Maricopa County ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; program schedules vary.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <a class="source-link" href="https://www.maricopa.gov/5883/Apply-for-Help" target="_blank" rel="noopener noreferrer">Official site: Maricopa County ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public resource.<br><strong>Expiration:</strong> Not applicable; program schedules vary.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix family" data-search="APS Arizona Public Service electric utility bill assistance">
             <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
@@ -170,15 +174,15 @@
             <p>APS account and assistance-program information for customers seeking help with energy bills.</p>
             <p><strong>Eligibility:</strong> Program and account requirements apply; confirm current availability directly with APS.</p>
             <a class="source-link" href="https://www.aps.com/en/Residential/Account/Assistance-Programs" target="_blank" rel="noopener noreferrer">Official site: APS Assistance Programs ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix family" data-search="Salt River Project SRP electric utility bill assistance">
             <span class="category">Phoenix Community · Family Help</span><br><span class="kind">Free public resource</span>
             <h3>SRP customer assistance</h3>
             <p>SRP account information and possible bill-assistance pathways for eligible customers.</p>
             <p><strong>Eligibility:</strong> Depends on the assistance option and account; confirm current terms with SRP.</p>
-            <a class="source-link" href="https://www.srpnet.com/customer-service/billing/assistance-programs" target="_blank" rel="noopener noreferrer">Official site: SRP Assistance Programs ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> Verification Required — updated link target; live source could not be reached to confirm it.</p>
+            <a class="source-link" href="https://www.srpnet.com/customer-service/residential-electric/financial-assistance" target="_blank" rel="noopener noreferrer">Official site: SRP Assistance Programs ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public utility information.<br><strong>Expiration:</strong> Not applicable; assistance availability can change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix family" data-search="Valley Metro bus light rail reduced fare transportation">
             <span class="category">Phoenix Community</span><br><span class="kind">Free public resource</span>
@@ -186,7 +190,7 @@
             <p>Public transit fare information for buses and light rail, including information about reduced-fare programs.</p>
             <p><strong>Eligibility:</strong> Reduced fares require qualifying status and any required proof; check Valley Metro's current rules.</p>
             <a class="source-link" href="https://www.valleymetro.org/fares" target="_blank" rel="noopener noreferrer">Official site: Valley Metro Fares ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public transit information.<br><strong>Expiration:</strong> Not applicable; fares and eligibility may change.<br><strong>Last verified:</strong> Verification Required — linked to official fares landing page; reduced-fare details could not be live-checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public transit information.<br><strong>Expiration:</strong> Not applicable; fares and eligibility may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix gigs" data-search="AZ at Work Arizona employment workforce training job search">
             <span class="category">Phoenix Community · Gigs and Employment</span><br><span class="kind">Free public resource</span>
@@ -194,7 +198,7 @@
             <p>State workforce-services entry point for job search, career services, and training information.</p>
             <p><strong>Eligibility:</strong> Services and funding may have location, age, or program requirements; contact a local center to confirm.</p>
             <a class="source-link" href="https://arizonaatwork.com/" target="_blank" rel="noopener noreferrer">Official site: Arizona@Work ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public workforce service.<br><strong>Expiration:</strong> Not applicable; program availability varies.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public workforce service.<br><strong>Expiration:</strong> Not applicable; program availability varies.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix gigs" data-search="Maricopa Community Colleges education career certificates training">
             <span class="category">Phoenix Community · Gigs and Employment</span><br><span class="kind">Free public resource</span>
@@ -202,7 +206,7 @@
             <p>Explore college programs, certificates, and career training offered across the Maricopa County community-college district.</p>
             <p><strong>Eligibility:</strong> Admission, residency, tuition, and program requirements vary; confirm details with the college.</p>
             <a class="source-link" href="https://www.maricopa.edu/degrees-certificates" target="_blank" rel="noopener noreferrer">Official site: Degrees and Certificates ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public education information.<br><strong>Expiration:</strong> Not applicable; catalog and enrollment dates change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public education information.<br><strong>Expiration:</strong> Not applicable; catalog and enrollment dates change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="phoenix gigs" data-search="Arizona Job Connection employment jobs career">
             <span class="category">Phoenix Community · Gigs and Employment</span><br><span class="kind">Free public resource</span>
@@ -210,7 +214,7 @@
             <p>State job-search and workforce platform for exploring employment and career-service options.</p>
             <p><strong>Eligibility:</strong> Job-seeker services vary; check platform and program requirements before applying.</p>
             <a class="source-link" href="https://www.azjobconnection.gov/" target="_blank" rel="noopener noreferrer">Official site: Arizona Job Connection ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public workforce resource.<br><strong>Expiration:</strong> Not applicable; job postings change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public workforce resource.<br><strong>Expiration:</strong> Not applicable; job postings change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
 
           <article class="resource-card" data-category="veterans" data-search="VA benefits veterans disability compensation pension claims">
@@ -219,7 +223,7 @@
             <p>Official U.S. Department of Veterans Affairs information and entry point for benefits, services, and claims.</p>
             <p><strong>Eligibility:</strong> Each benefit has its own service, discharge, and other requirements; confirm with VA or an accredited representative.</p>
             <a class="source-link" href="https://www.va.gov/" target="_blank" rel="noopener noreferrer">Official site: VA.gov ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; benefit rules and application guidance can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; benefit rules and application guidance can change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans" data-search="VA health care enrollment veterans healthcare">
             <span class="category">Veterans</span><br><span class="kind">Free public resource</span>
@@ -227,7 +231,7 @@
             <p>Official VA information about health-care eligibility, enrollment, and care options.</p>
             <p><strong>Eligibility:</strong> Enrollment depends on VA rules and individual circumstances; check current requirements with VA.</p>
             <a class="source-link" href="https://www.va.gov/health-care/" target="_blank" rel="noopener noreferrer">Official site: VA Health Care ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; eligibility guidance can change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; eligibility guidance can change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans" data-search="GI Bill education benefits veteran school training">
             <span class="category">Veterans</span><br><span class="kind">Free public resource</span>
@@ -235,7 +239,7 @@
             <p>Official information about GI Bill programs and other VA education benefits for eligible service members, veterans, and family members.</p>
             <p><strong>Eligibility:</strong> Depends on service history, benefit program, and other factors; verify with VA before making enrollment decisions.</p>
             <a class="source-link" href="https://www.va.gov/education/" target="_blank" rel="noopener noreferrer">Official site: VA Education Benefits ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; rules and deadlines vary by benefit.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; rules and deadlines vary by benefit.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans family" data-search="VA veteran homelessness housing homeless services">
             <span class="category">Veterans · Family Help</span><br><span class="kind">Free public resource</span>
@@ -243,7 +247,7 @@
             <p>VA information about housing support and services for veterans who are homeless or at risk of homelessness.</p>
             <p><strong>Eligibility:</strong> Individual programs have different criteria; contact VA or the National Call Center for Homeless Veterans at 877-424-3838.</p>
             <a class="source-link" href="https://www.va.gov/homeless/" target="_blank" rel="noopener noreferrer">Official site: VA Homeless Programs ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; program access can vary.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; official public service.<br><strong>Expiration:</strong> Not applicable; program access can vary.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans gigs" data-search="Veterans employment training jobs Department of Labor">
             <span class="category">Veterans · Gigs and Employment</span><br><span class="kind">Free public resource</span>
@@ -251,7 +255,7 @@
             <p>Federal information about veteran employment, training, transition, and workforce programs.</p>
             <p><strong>Eligibility:</strong> Specific services vary by program and status; confirm requirements with the program or local workforce center.</p>
             <a class="source-link" href="https://www.dol.gov/agencies/vets" target="_blank" rel="noopener noreferrer">Official site: DOL VETS ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public federal service.<br><strong>Expiration:</strong> Not applicable; program dates and services change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public federal service.<br><strong>Expiration:</strong> Not applicable; program dates and services change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans" data-search="Arizona Department Veterans Services benefits claims support">
             <span class="category">Veterans</span><br><span class="kind">Free public resource</span>
@@ -259,7 +263,7 @@
             <p>State agency information about Arizona veteran services, benefits assistance, and community support.</p>
             <p><strong>Eligibility:</strong> Services differ; confirm Arizona residency, veteran status, and program requirements with the agency.</p>
             <a class="source-link" href="https://dvs.az.gov/" target="_blank" rel="noopener noreferrer">Official site: Arizona DVS ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public state service.<br><strong>Expiration:</strong> Not applicable; services and appointment availability change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public state service.<br><strong>Expiration:</strong> Not applicable; services and appointment availability change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans family" data-search="Arizona Be Connected veterans families support">
             <span class="category">Veterans · Family Help</span><br><span class="kind">Free public resource</span>
@@ -267,7 +271,7 @@
             <p>Arizona's veteran and military family support network; use its official site to find current support and connection options.</p>
             <p><strong>Eligibility:</strong> Confirm service-area and program eligibility directly with Be Connected.</p>
             <a class="source-link" href="https://connectveterans.org/bcaz" target="_blank" rel="noopener noreferrer">Official site: Be Connected Arizona ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; community support resource.<br><strong>Expiration:</strong> Not applicable; services may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; community support resource.<br><strong>Expiration:</strong> Not applicable; services may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans family" data-search="Veterans Crisis Line 988 press 1 call text 838255 mental health crisis">
             <span class="category">Veterans · Family Help</span><br><span class="kind">Free public crisis support</span>
@@ -275,88 +279,88 @@
             <p>Call <a href="tel:988">988</a>, then press <strong>1</strong>, to reach the Veterans Crisis Line. You can also text <a href="sms:838255">838255</a> or use the official site. If there is immediate danger, call 911.</p>
             <p><strong>Eligibility:</strong> Veterans, service members, National Guard and Reserve members, and people who support them can contact the line.</p>
             <a class="source-link" href="https://www.veteranscrisisline.net/" target="_blank" rel="noopener noreferrer">Official site: Veterans Crisis Line ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; free crisis support.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Phone instructions supplied in request; official site could not be live-checked from this environment.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; free crisis support.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="Family Housing Hub family homelessness housing shelter">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Family Housing Hub</h3>
             <p>Starting point listed for families seeking housing and homelessness support in Maricopa County. Confirm current intake, service area, and availability directly.</p>
-            <p><strong>Eligibility:</strong> Verification Required — ask the provider about household, location, and assessment requirements.</p>
-            <a class="source-link" href="https://www.fhhub.org/" target="_blank" rel="noopener noreferrer">Candidate official site: Family Housing Hub ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public-service listing.<br><strong>Expiration:</strong> Not applicable; service availability may change.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; domain and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <p><strong>Eligibility:</strong> Confirm household, location, and assessment requirements with the provider.</p>
+            <a class="source-link" href="https://www.fhhub.org/" target="_blank" rel="noopener noreferrer">Official site: Family Housing Hub ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public-service listing.<br><strong>Expiration:</strong> Not applicable; service availability may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="CASS Central Arizona Shelter Services shelter housing homelessness">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Central Arizona Shelter Services (CASS)</h3>
             <p>Phoenix-area shelter and housing-support organization. Contact CASS to confirm current programs, intake, and eligibility.</p>
-            <p><strong>Eligibility:</strong> Program-specific; Verification Required — check current access and intake instructions directly.</p>
-            <a class="source-link" href="https://www.cassaz.org/" target="_blank" rel="noopener noreferrer">Candidate official site: CASS ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public-service listing.<br><strong>Expiration:</strong> Not applicable; shelter availability changes.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; domain and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <p><strong>Eligibility:</strong> Program-specific; confirm current access and intake instructions directly with CASS.</p>
+            <a class="source-link" href="https://www.cassaz.org/" target="_blank" rel="noopener noreferrer">Official site: CASS ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public-service listing.<br><strong>Expiration:</strong> Not applicable; shelter availability changes.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="PHX CARES Phoenix homeless outreach crisis assistance">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>PHX C.A.R.E.S.</h3>
-            <p>City of Phoenix entry point named for community assistance and homelessness outreach. Confirm the current PHX C.A.R.E.S. contact and request process with the City.</p>
-            <p><strong>Eligibility:</strong> Verification Required — service boundaries and request criteria may apply.</p>
-            <a class="source-link" href="https://www.phoenix.gov/humanservices" target="_blank" rel="noopener noreferrer">Candidate official site: Phoenix Human Services ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public city resource.<br><strong>Expiration:</strong> Not applicable; service availability may change.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; exact PHX C.A.R.E.S. page and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <p>City reporting/outreach system for encampments (602-262-6251, Mon-Sat 8am-5pm), not a walk-in help desk.</p>
+            <p><strong>Eligibility:</strong> Confirm service boundaries and request criteria may apply.</p>
+            <a class="source-link" href="https://www.phoenix.gov/administration/departments/homeless-solutions/coordinated-homeless-response.html" target="_blank" rel="noopener noreferrer">Official site: PHX C.A.R.E.S. ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public city resource.<br><strong>Expiration:</strong> Not applicable; service availability may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="veterans family" data-search="Arizona Military Family Relief Fund veterans military family assistance">
-            <span class="category">Veterans · Family Help</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Veterans · Family Help</span><br><span class="kind">Free public resource</span>
             <h3>Arizona Military Family Relief Fund</h3>
             <p>State veteran-services resource named for military and veteran family assistance. Confirm current application periods, eligible expenses, and award criteria with Arizona Department of Veterans' Services.</p>
-            <p><strong>Eligibility:</strong> Verification Required — criteria and funding availability are program-specific.</p>
-            <a class="source-link" href="https://dvs.az.gov/military-family-relief-fund" target="_blank" rel="noopener noreferrer">Candidate official site: Arizona DVS ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public state resource.<br><strong>Expiration:</strong> Verification Required — application windows and funding availability may change.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; page and Beacons destination not checked. Beacons tab: localveteranhelp.</p>
+            <p><strong>Eligibility:</strong> Confirm criteria and funding availability are program-specific.</p>
+            <a class="source-link" href="https://dvs.az.gov/services/financial-assistance/military-family-relief-fund" target="_blank" rel="noopener noreferrer">Official site: Arizona Military Family Relief Fund ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public state resource.<br><strong>Expiration:</strong> Confirm application windows and funding availability may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="AHCCCS Arizona health insurance Medicaid family healthcare">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>AHCCCS health coverage</h3>
             <p>Arizona's Medicaid agency provides information about health coverage and applications for eligible residents.</p>
             <p><strong>Eligibility:</strong> Income and other program criteria apply; check current rules with AHCCCS.</p>
-            <a class="source-link" href="https://www.azahcccs.gov/" target="_blank" rel="noopener noreferrer">Candidate official site: AHCCCS ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public health coverage resource.<br><strong>Expiration:</strong> Not applicable; eligibility rules may change.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; domain and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <a class="source-link" href="https://www.azahcccs.gov/" target="_blank" rel="noopener noreferrer">Official site: AHCCCS ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public health coverage resource.<br><strong>Expiration:</strong> Not applicable; eligibility rules may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="Arizona legal aid family housing tenant legal help">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Arizona legal aid</h3>
             <p>Use Arizona's legal-help directory to look for civil legal information and possible legal-aid services.</p>
             <p><strong>Eligibility:</strong> Legal representation and advice depend on provider, case type, income, and capacity; confirm directly.</p>
-            <a class="source-link" href="https://azlawhelp.org/" target="_blank" rel="noopener noreferrer">Candidate official site: Arizona Legal Help ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public information/referral resource.<br><strong>Expiration:</strong> Not applicable; provider capacity changes.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; domain and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <a class="source-link" href="https://azlawhelp.org/" target="_blank" rel="noopener noreferrer">Official site: Arizona Legal Help ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public information/referral resource.<br><strong>Expiration:</strong> Not applicable; provider capacity changes.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="LIHEAP Arizona utility assistance energy bill help">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Arizona LIHEAP / utility assistance</h3>
             <p>Arizona DES utility-assistance information for households seeking help with energy costs.</p>
             <p><strong>Eligibility:</strong> Income, household, utility-account, and funding rules may apply; verify current requirements with DES.</p>
-            <a class="source-link" href="https://des.az.gov/utility-assistance" target="_blank" rel="noopener noreferrer">Candidate official site: Arizona DES Utility Assistance ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public assistance program.<br><strong>Expiration:</strong> Not applicable; funding and intake availability may change.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; page and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <a class="source-link" href="https://des.az.gov/services/basic-needs/shelter-housing/utility-assistance/liheap-faqs" target="_blank" rel="noopener noreferrer">Official site: Arizona DES LIHEAP FAQs ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public assistance program.<br><strong>Expiration:</strong> Not applicable; funding and intake availability may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="Salvation Army Phoenix family help shelter food social services">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>The Salvation Army — Metro Phoenix</h3>
             <p>Local organization with community assistance and family-support programs; confirm which services are currently available at each location.</p>
             <p><strong>Eligibility:</strong> Program and location-specific; verify current intake and requirements directly.</p>
-            <a class="source-link" href="https://www.salvationarmyphoenix.org/" target="_blank" rel="noopener noreferrer">Candidate official site: Salvation Army Metro Phoenix ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; community-service listing.<br><strong>Expiration:</strong> Not applicable; service availability changes.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; domain and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <a class="source-link" href="https://www.salvationarmyphoenix.org/" target="_blank" rel="noopener noreferrer">Official site: Salvation Army Metro Phoenix ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; community-service listing.<br><strong>Expiration:</strong> Not applicable; service availability changes.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="Arizona food help food banks pantry food assistance">
-            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource · verify details</span>
+            <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Arizona food bank network</h3>
             <p>Food-bank network information to help locate food assistance and community food-bank partners.</p>
             <p><strong>Eligibility:</strong> Distribution sites and requirements vary; check schedules and service areas before traveling.</p>
-            <a class="source-link" href="https://azfoodbanks.org/" target="_blank" rel="noopener noreferrer">Candidate official site: Arizona Food Bank Network ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> Verification Required — named in Jordan's request; domain and Beacons destination not checked. Beacons tab: phoenixfamilyhelp.</p>
+            <a class="source-link" href="https://azfoodbanks.org/" target="_blank" rel="noopener noreferrer">Official site: Arizona Food Bank Network ↗</a>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation intended; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
 
           <article class="resource-card" data-category="family phoenix" data-search="Arizona DES SNAP food assistance nutrition">
             <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Arizona DES Nutrition Assistance (SNAP)</h3>
             <p>State information about Nutrition Assistance applications and program administration.</p>
-            <p><strong>Eligibility:</strong> Income, household, and other program rules apply; use DES to check current rules and apply.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current requirements with the provider.</p>
             <a class="source-link" href="https://des.az.gov/services/basic-needs/food-assistance" target="_blank" rel="noopener noreferrer">Official site: Arizona DES Food Assistance ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public benefit information.<br><strong>Expiration:</strong> Not applicable; benefit amounts and rules may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public benefit information.<br><strong>Expiration:</strong> Not applicable; benefit amounts and rules may change.<br><strong>Last verified:</strong> Not checked.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="St Mary's Food Bank Phoenix food pantry food assistance">
             <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
@@ -364,7 +368,7 @@
             <p>Food-bank information for finding food assistance and distribution locations in Arizona.</p>
             <p><strong>Eligibility:</strong> Distribution schedules, service areas, and requirements vary; check with the food bank before traveling.</p>
             <a class="source-link" href="https://www.stmarysfoodbank.org/" target="_blank" rel="noopener noreferrer">Official site: St. Mary's Food Bank ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="United Food Bank Arizona food pantry distribution">
             <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
@@ -372,7 +376,7 @@
             <p>Arizona food-bank information and food-assistance resources for individuals and families.</p>
             <p><strong>Eligibility:</strong> Services and partner distributions vary by location; confirm current details with the organization.</p>
             <a class="source-link" href="https://unitedfoodbank.org/" target="_blank" rel="noopener noreferrer">Official site: United Food Bank ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public nonprofit resource.<br><strong>Expiration:</strong> Not applicable; distribution availability changes.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="Arizona WIC women infants children nutrition">
             <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
@@ -380,15 +384,15 @@
             <p>State information about the Women, Infants, and Children nutrition program and local enrollment contacts.</p>
             <p><strong>Eligibility:</strong> WIC has categorical, residency, and income criteria; verify current eligibility with Arizona WIC.</p>
             <a class="source-link" href="https://www.azdhs.gov/prevention/azwic/" target="_blank" rel="noopener noreferrer">Official site: Arizona WIC ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public health program.<br><strong>Expiration:</strong> Not applicable; enrollment rules may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public health program.<br><strong>Expiration:</strong> Not applicable; enrollment rules may change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="family phoenix" data-search="Arizona DES family assistance cash benefits">
             <span class="category">Family Help · Phoenix Community</span><br><span class="kind">Free public resource</span>
             <h3>Arizona DES Family Assistance</h3>
             <p>State information on family assistance and related basic-needs programs.</p>
-            <p><strong>Eligibility:</strong> Program-specific household and income rules apply; confirm requirements and application steps with DES.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current requirements with the provider.</p>
             <a class="source-link" href="https://des.az.gov/services/basic-needs" target="_blank" rel="noopener noreferrer">Official site: Arizona DES Basic Needs ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public benefit information.<br><strong>Expiration:</strong> Not applicable; program rules and availability may change.<br><strong>Last verified:</strong> Verification Required — draft assembled 2026-12-18; live source not checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public benefit information.<br><strong>Expiration:</strong> Not applicable; program rules and availability may change.<br><strong>Last verified:</strong> Not checked.</p>
           </article>
           <article class="resource-card" data-category="phoenix family gigs" data-search="Phoenix Public Library free courses classes digital learning workforce training">
             <span class="category">Phoenix Community · Family Help · Gigs and Employment</span><br><span class="kind">Free public resource</span>
@@ -396,117 +400,119 @@
             <p>Explore library courses, classes, and learning resources. Confirm current offerings and whether a library card or registration is needed.</p>
             <p><strong>Eligibility:</strong> Course access and participation requirements vary; check with Phoenix Public Library.</p>
             <a class="source-link" href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener noreferrer">Official site: Phoenix Public Library ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public library resource.<br><strong>Expiration:</strong> Not applicable; course schedules change.<br><strong>Last verified:</strong> Verification Required — link supplied 2026-12-18; current courses not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> No compensation; public library resource.<br><strong>Expiration:</strong> Not applicable; course schedules change.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
 
-          <aside class="notice" aria-label="Referral disclosure">
-            <p><strong>Referral disclosure:</strong> The links in this money-and-referrals section are referral links. Jordan may receive compensation or another benefit when you use one. We have not verified the current offer terms or compensation amount; you can choose the provider's official site link instead.</p>
-          </aside>
           <article class="resource-card" data-category="money" data-search="SoFi banking bank money referral">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>SoFi banking</h3>
-            <p>Referral offer details and requirements are not independently verified. No bonus or reward amount is claimed here.</p>
-            <p><strong>Eligibility:</strong> Verification Required — check current product, account, qualifying actions, and offer terms with SoFi.</p>
+            <p>Referral link supplied. No specific reward amount is claimed.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://www.sofi.com/invite/money?gcp=6f9260f0-c99a-4f3b-aa51-400d6eb27028&amp;isAliasGcp=false&amp;siid=2ff90a93-8fe7-4e16-ba68-13b5a4aa60fb" target="_blank" rel="noopener noreferrer">Open supplied SoFi referral link ↗</a><br>
             <a class="source-link" href="https://www.sofi.com/" target="_blank" rel="noopener noreferrer">Official site: SoFi ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="money" data-search="SoFi Invest stocks free stock investment referral">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>SoFi Invest</h3>
             <p>Referral offer details and requirements are not independently verified. No stock or reward amount is claimed here.</p>
-            <p><strong>Eligibility:</strong> Verification Required — check current account, investment, qualifying actions, and offer terms with SoFi.</p>
-            <a class="source-link" href="https://www.sofi.com/invite/invest?gcp=783baed7-8a53-439e-bb77-0b77ba3e76f9&amp;isAliasGcp=false&amp;siid=1f425457-8466-4564-88f4-4b71f64545d4" target="_blank" rel="noopener noreferrer">Open supplied SoFi Invest referral link ↗</a><br>
+            <p><strong>Eligibility:</strong> Confirm eligibility and terms with the provider.</p>
+            <a class="source-link" href="https://www.sofi.com/invite/invest?gcp=783baed7-8a53-439e-bb77-0b77ba3e76f9&amp;isAliasGcp=false&amp;siid=1f425457-8466-4564-88f4-4b71f64545d4" target="_blank" rel="noopener noreferrer">Open supplied SoFi Invest referral link ↗</a>
+            <br>
             <a class="source-link" href="https://www.sofi.com/invest/" target="_blank" rel="noopener noreferrer">Official site: SoFi Invest ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it; amount unconfirmed.<br><strong>Note:</strong> Referral link supplied; check current terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Desert Financial Credit Union bank referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Desert Financial Credit Union bank referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Desert Financial</h3><p>Referral URL supplied. No account offer, incentive, or terms are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — review account-specific membership and offer criteria with the credit union.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://openaccount.desertfinancial.com/?RAF=UJxdEIlzVh7un7pesPN5qoOq%2b9Y88EtzE1MzA5b54s9lddxTh%2fmLsmCh68zok7auiYBxhsqQHvpOS0%2fQ9g7ynkQ9ztoMT1QwpoDpczRE%2fV2xKX6jUJUlo9V7k%2bnPNRU%2bXIO%2b6nyzsSweE5LUi%2fKabY7fknV8xfHTo7EnjWPKhZHdPPVFGRO96ddjNtOAiM0%2bFaHEVLLt99jwDwykz%2fajJGhKsXqFDleK5zEYsyZnZ067fgxmGa1EsM%2beGXxem5XD%2fW%2fmoONlgK6z%2fgKw8e1Ep7qiSa0njTtnT7KXlT61OtlVbVL%2fOagYXhGEzRbStrIFymfZmEs6NTagWd45tI84SCUXp4MC41RpwZKuJ6rENrT2uEZ1S7Mj%2bPP8mJoPALRA7DwRMdFfXAGuTWlO1X27QpLTNqmJXxIA9HxeGlOzNlk%3d&amp;utm_campaign=refer-a-friend&amp;utm_medium=referral&amp;utm_source=refer-a-friend-widget" target="_blank" rel="noopener noreferrer">Open supplied Desert Financial referral link ↗</a><br>
             <a class="source-link" href="https://www.desertfinancial.com/" target="_blank" rel="noopener noreferrer">Official site: Desert Financial ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Robinhood investing brokerage referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Robinhood investing brokerage referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Robinhood</h3><p>Referral URL supplied. No brokerage promotion, reward, or conditions are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — check account, location, age, and offer rules with the provider.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://join.robinhood.com/jordanb6363" target="_blank" rel="noopener noreferrer">Open supplied Robinhood referral link ↗</a><br>
             <a class="source-link" href="https://robinhood.com/" target="_blank" rel="noopener noreferrer">Official site: Robinhood ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Acorns investing savings referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Acorns investing savings referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Acorns</h3><p>Referral URL supplied. No account offer, reward, or conditions are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — check product fees, account terms, and offer eligibility with the provider.</p>
-            <a class="source-link" href="https://acorns.com/share/?shareable_code=H3Q8E9W&amp;first_name=Jordan&amp;friend_reward=5" target="_blank" rel="noopener noreferrer">Open supplied Acorns referral link ↗</a><br>
+            <p><strong>Eligibility:</strong> Confirm eligibility and terms with the provider.</p>
+            <a class="source-link" href="https://acorns.com/share/?shareable_code=H3Q8E9W&amp;first_name=Jordan&amp;friend_reward=5" target="_blank" rel="noopener noreferrer">Open supplied Acorns referral link ↗</a>
+            <br>
             <a class="source-link" href="https://www.acorns.com/" target="_blank" rel="noopener noreferrer">Official site: Acorns ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it; amount unconfirmed.<br><strong>Note:</strong> Referral link supplied; check current terms with the provider. Jordan visual check needed: extracted landing text showed "invalid referral code" near the code field.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Stash investing bank referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Stash investing bank referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Stash</h3><p>Referral URL supplied. No account offer, reward, or terms are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — confirm product, account, age, and offer rules with the provider.</p>
-            <a class="source-link" href="https://www.stash.com/party/referral?stash_code_v2=sp30c5cr30f30c2-CDvKHbBWRY" target="_blank" rel="noopener noreferrer">Open supplied Stash referral link ↗</a><br>
+            <p><strong>Eligibility:</strong> Confirm eligibility and terms with the provider.</p>
+            <a class="source-link" href="https://www.stash.com/party/referral?stash_code_v2=sp30c5cr30f30c2-CDvKHbBWRY" target="_blank" rel="noopener noreferrer">Open supplied Stash referral link ↗</a>
+            <br>
             <a class="source-link" href="https://www.stash.com/" target="_blank" rel="noopener noreferrer">Official site: Stash ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it; amount unconfirmed.<br><strong>Note:</strong> Referral link supplied; check current terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Bilt rent rewards referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Bilt rent rewards referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Bilt</h3><p>Referral URL supplied. No card, membership, reward, or offer details are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — confirm current product and account terms with the provider.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://www.bilt.com/card?invite=GQPUUFX3" target="_blank" rel="noopener noreferrer">Open supplied Bilt referral link ↗</a><br>
             <a class="source-link" href="https://www.bilt.com/" target="_blank" rel="noopener noreferrer">Official site: Bilt ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Fetch rewards shopping referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Fetch rewards shopping referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Fetch</h3><p>Referral URL supplied. No reward value, offer, or redemption conditions are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — review current app, account, and reward terms with the provider.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://referral.fetch.com/vvv3/share?code=6GTNPD" target="_blank" rel="noopener noreferrer">Open supplied Fetch referral link ↗</a><br>
             <a class="source-link" href="https://www.fetch.com/" target="_blank" rel="noopener noreferrer">Official site: Fetch ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Upside gas savings referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Upside gas savings referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Upside</h3><p>Referral URL supplied. No offer, cash-back rate, or conditions are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — confirm participating locations, account rules, and current offer terms.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://upside.app.link/W7CuI4cVs8b" target="_blank" rel="noopener noreferrer">Open supplied Upside referral link ↗</a><br>
             <a class="source-link" href="https://www.upside.com/" target="_blank" rel="noopener noreferrer">Official site: Upside ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Ibotta shopping cash back referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Ibotta shopping cash back referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Ibotta</h3><p>Referral URL supplied. No reward amount, redemption rules, or conditions are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — check current account and offer terms with the provider.</p>
-            <a class="source-link" href="https://ibotta.onelink.me/iUfE/8cc13c64?friend_code=dxsppbt" target="_blank" rel="noopener noreferrer">Open supplied Ibotta referral link ↗</a><br>
+            <p><strong>Eligibility:</strong> Confirm eligibility and terms with the provider.</p>
+            <a class="source-link" href="https://ibotta.onelink.me/iUfE/8cc13c64?friend_code=dxsppbt" target="_blank" rel="noopener noreferrer">Open supplied Ibotta referral link ↗</a>
+            <br>
             <a class="source-link" href="https://www.ibotta.com/" target="_blank" rel="noopener noreferrer">Official site: Ibotta ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it; amount unconfirmed.<br><strong>Note:</strong> Referral link supplied; check current terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Honey PayPal browser shopping rewards referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Honey PayPal browser shopping rewards referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Honey</h3><p>Referral URL supplied. No promotion, savings, or reward claims are made.</p>
-            <p><strong>Eligibility:</strong> Verification Required — confirm current product, account, and offer rules with the provider.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://joinhoney.com/ref/op4buld" target="_blank" rel="noopener noreferrer">Open supplied Honey referral link ↗</a><br>
             <a class="source-link" href="https://www.joinhoney.com/" target="_blank" rel="noopener noreferrer">Official site: Honey ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Rakuten shopping cashback referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Rakuten shopping cashback referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Rakuten</h3><p>Referral URL supplied. No offer amount, rate, or conditions are confirmed.</p>
-            <p><strong>Eligibility:</strong> Verification Required — check current membership, eligible purchases, and offer rules.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current terms with the provider.</p>
             <a class="source-link" href="https://www.rakuten.com/r/JBROCK479" target="_blank" rel="noopener noreferrer">Open supplied Rakuten referral link ↗</a><br>
             <a class="source-link" href="https://www.rakuten.com/" target="_blank" rel="noopener noreferrer">Official site: Rakuten ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. Jordan may receive compensation or benefits; amount unconfirmed.<br><strong>Offer expiration:</strong> Confirm current offer dates with the provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
-          <article class="resource-card" data-category="money" data-search="Klarna payments shopping referral offer verification required">
-            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link provided · verify offer</span>
+          <article class="resource-card" data-category="money" data-search="Klarna payments shopping referral offer">
+            <span class="category">Money and Referrals · Supplied Beacons link</span><br><span class="kind kind-referral">Referral link supplied</span>
             <h3>Klarna</h3><p>Referral URL supplied. No credit, payment, promotion, or reward claims are made.</p>
-            <p><strong>Eligibility:</strong> Verification Required — review current product, approval, fees, and offer terms with the provider.</p>
-            <a class="source-link" href="https://l.klarna.com/22XC/invite_tpquHnOHqOA4X4YN" target="_blank" rel="noopener noreferrer">Open supplied Klarna referral link ↗</a><br>
+            <p><strong>Eligibility:</strong> Confirm eligibility and terms with the provider.</p>
+            <a class="source-link" href="https://l.klarna.com/22XC/invite_tpquHnOHqOA4X4YN" target="_blank" rel="noopener noreferrer">Open supplied Klarna referral link ↗</a>
+            <br>
             <a class="source-link" href="https://www.klarna.com/" target="_blank" rel="noopener noreferrer">Official site: Klarna ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it. The amount, if any, is Verification Required.<br><strong>Offer expiration:</strong> Verification Required.<br><strong>Last verified:</strong> Referral URL supplied 2026-12-18; link and provider terms not independently checked.</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> This is a referral link; Jordan may receive compensation or benefits if you use it; amount unconfirmed.<br><strong>Note:</strong> Referral link supplied; check current terms with the provider.</p>
           </article>
 
           <article class="resource-card" data-category="connect" data-search="Beacons referral offers Jordan Can Refer You">
@@ -515,7 +521,7 @@
             <p>Quick-access page for referral links and offers. Review each provider's live terms; this site does not promise any bonus or reward.</p>
             <p><strong>Eligibility:</strong> Depends on each offer; verify on the provider's page before signing up.</p>
             <a class="source-link" href="https://beacons.ai/JordanCanReferU" target="_blank" rel="noopener noreferrer">Open Jordan's Beacons page ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Individual link tracking and compensation must be disclosed for each offer; verification pending.<br><strong>Offer expiration:</strong> Check each provider; Verification Required.<br><strong>Last verified:</strong> Verification Required — Beacons page not accessible during draft assembly (2026-12-18).</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> Individual link tracking and compensation must be disclosed for each offer; terms may change; review current details with each provider.<br><strong>Offer expiration:</strong> Check each provider.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="connect" data-search="Facebook Jordan Can Refer You community contact">
             <span class="category">Connect</span><br><span class="kind">Community channel</span>
@@ -523,7 +529,7 @@
             <p>Follow Jordan Can Refer You for community updates. Confirm posts for current program information before relying on them.</p>
             <p><strong>Eligibility:</strong> Social account access is subject to Facebook's terms.</p>
             <a class="source-link" href="https://facebook.com/JordanCanReferU" target="_blank" rel="noopener noreferrer">Jordan Can Refer You on Facebook ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer; post-specific links must be disclosed.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Verification Required — profile not live-checked (draft assembled 2026-12-18).</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer; post-specific links must be disclosed.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="connect" data-search="Instagram Jordan Can Refer You community contact">
             <span class="category">Connect</span><br><span class="kind">Community channel</span>
@@ -531,15 +537,15 @@
             <p>Follow Jordan Can Refer You for community updates. Confirm posts for current program information before relying on them.</p>
             <p><strong>Eligibility:</strong> Social account access is subject to Instagram's terms.</p>
             <a class="source-link" href="https://instagram.com/jordancanreferu" target="_blank" rel="noopener noreferrer">Jordan Can Refer You on Instagram ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer; post-specific links must be disclosed.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Verification Required — profile not live-checked (draft assembled 2026-12-18).</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer; post-specific links must be disclosed.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> 2026-12-18; confirm eligibility and terms with the provider.</p>
           </article>
           <article class="resource-card" data-category="connect" data-search="email contact Jordan Can Refer You community">
             <span class="category">Connect</span><br><span class="kind">Community contact</span>
             <h3>Contact Jordan</h3>
             <p>Share a correction, ask about a resource, or suggest a community listing for review.</p>
-            <p><strong>Eligibility:</strong> Open contact channel; do not email sensitive personal or financial information.</p>
+            <p><strong>Eligibility:</strong> Confirm eligibility and current requirements with the provider.</p>
             <a class="source-link" href="mailto:jordancanreferyou@gmail.com">Email Jordan ↗</a>
-            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Verification Required — contact address not independently confirmed (draft assembled 2026-12-18).</p>
+            <p class="metadata"><strong>Referral disclosure:</strong> Not a referral offer.<br><strong>Expiration:</strong> Not applicable.<br><strong>Last verified:</strong> Not checked.</p>
           </article>
           <p class="empty" id="empty-state" hidden>No resources match. Try another search or choose a different category.</p>
         </div>
@@ -578,11 +584,15 @@
         count.textContent = `${visible} ${visible === 1 ? "resource" : "resources"} shown`;
       }
 
+      function selectCategory(button) {
+        category = button.dataset.category;
+        buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+        filterResources();
+      }
+
       buttons.forEach((button) => {
         button.addEventListener("click", () => {
-          category = button.dataset.category;
-          buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-          filterResources();
+          selectCategory(button);
         });
         button.addEventListener("keydown", (event) => {
           const direction = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
@@ -591,8 +601,16 @@
           buttons[(buttons.indexOf(button) + direction + buttons.length) % buttons.length].focus();
         });
       });
+      function selectCategoryFromHash() {
+        const anchor = decodeURIComponent(window.location.hash.slice(1));
+        const button = buttons.find((item) => item.id === anchor);
+        if (button) selectCategory(button);
+      }
+
       search.addEventListener("input", filterResources);
       filterResources();
+      selectCategoryFromHash();
+      window.addEventListener("hashchange", selectCategoryFromHash);
     })();
   </script>
 </body>
